@@ -1,0 +1,233 @@
+{
+  "app_id": "muse-apps.my-health",
+  "name": "GoingSteady Health",
+  "publisher": {
+    "name": "GoingSteady",
+    "contact": "https://www.youtube.com/@GoingSteadyApps"
+  },
+  "version": "2026.12.15",
+  "build_timestamp": "2026-12-15T05:50:46.618Z",
+  "released_at": "2026-12-15T05:51:47Z",
+  "changelog": "See CHANGELOG.md \u2014 GoingSteady Health 2026.12.15.",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "size": 1068,
+      "sha256": "91dcc9f60559d38057b72738fa0e666e8a43f96b522bc50c21065813b32fd194"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 1030,
+      "sha256": "c42827bcd2ddd2eccd94b0778f2d3af210a49f4fabe6bd79be1d1932c1ebbfe6"
+    },
+    {
+      "path": "DESIGN-RATIONALE.md",
+      "size": 20355,
+      "sha256": "ce2bcece7c81741c8ed86e2fa5e4e9fb915dc9709f271d381c9b338cc5bda293"
+    },
+    {
+      "path": "LICENSE",
+      "size": 301,
+      "sha256": "12bd85286671c9a81693ee0893db8c41ea219a921a2d9963f4f386c4d4e11824"
+    },
+    {
+      "path": "PACKAGE-NOTES.md",
+      "size": 571,
+      "sha256": "a051274b298638bcc18fce3b1669603ffbf372ae1d01807ba40eb174f8c598ec"
+    },
+    {
+      "path": "bun.lock",
+      "size": 20328,
+      "sha256": "52c7ca0de1422be8689cdfd104a34a8c7ab0bf729a169022bb5b92a1a3eec5a9"
+    },
+    {
+      "path": "bunfig.toml",
+      "size": 497,
+      "sha256": "77c99038fe2cbbdb274e3b324fc20cd0a02a3d3c1db2674d8703e0d2c8b7145e"
+    },
+    {
+      "path": "client/build.mjs",
+      "size": 361,
+      "sha256": "e828666e5d505cbc481c7ddddd0d16000832fc26faf4177f3e312db2fdf1c4cc"
+    },
+    {
+      "path": "client/index.html",
+      "size": 583,
+      "sha256": "4898c50777bf0bc943160e5fd7c78da17a60dd61ec0d7d06565f6869c970176d"
+    },
+    {
+      "path": "client/src/App.tsx",
+      "size": 676312,
+      "sha256": "f386e40a16470b81c54678671808d477cb2f0871feb2d294bcbbb9bcf3027ca8"
+    },
+    {
+      "path": "client/src/BarcodeScan.tsx",
+      "size": 19304,
+      "sha256": "688d973eb9add08ea8bc76f5334f69e68c154807727c5fd8232ac6abfd222ff2"
+    },
+    {
+      "path": "client/src/api.ts",
+      "size": 4194,
+      "sha256": "32e88e2e77e219e934e71d826e134bc9e9551e21305527d0d359a541efbf1451"
+    },
+    {
+      "path": "client/src/globals.d.ts",
+      "size": 97,
+      "sha256": "7ea7d08aade29a9c8f0f158412a100fd4b7b8d25d8fe230908398ffb16394b34"
+    },
+    {
+      "path": "client/src/main.tsx",
+      "size": 1318,
+      "sha256": "d3bcba69b1753c5feb0454191c71a3a325fd00a55736f4155442b9122405d458"
+    },
+    {
+      "path": "client/src/theme.css",
+      "size": 3004,
+      "sha256": "c48836a9d47dc406bbfcf5b977938862ff992c346a1c99ddab9375a7f1568701"
+    },
+    {
+      "path": "client/tsconfig.json",
+      "size": 357,
+      "sha256": "949bf06992a23f6d3f8352f2777d4304bf32f8142e2131bcf0599b9b0e7316b9"
+    },
+    {
+      "path": "drizzle/0001_baseline.sql",
+      "size": 12880,
+      "sha256": "07fb4de3bf79f61a22e5cacade5cf083297b4404cb1bebcf925933505514b4f2"
+    },
+    {
+      "path": "drizzle/meta/_journal.json",
+      "size": 199,
+      "sha256": "a140bd5615cd303478899a8ae24b03b58cb78d96ec19bfddd4fdf421c490f4c2"
+    },
+    {
+      "path": "package.json",
+      "size": 1069,
+      "sha256": "09f15230966278095c21f40a104af4e214cbcf87aab12a425b1c776dbc052da3"
+    },
+    {
+      "path": "scripts/generate-baseline.ts",
+      "size": 5410,
+      "sha256": "6425a7e5bc444739d942aca6fdccb7c0d07f82d90f1173b032c5a422e4cdd3d8"
+    },
+    {
+      "path": "server/src/actions.ts",
+      "size": 623157,
+      "sha256": "7cffe6e03ccbadcbbbfced2332f167a20202015010664501239cfcd2da588fa2"
+    },
+    {
+      "path": "server/src/logic.ts",
+      "size": 333352,
+      "sha256": "ef2a7cfaa1e6bd1c3750c5f5c9158f9b5e2d248b21abed9ac0b1c9fb7d4aad04"
+    },
+    {
+      "path": "server/src/schema.ts",
+      "size": 35951,
+      "sha256": "bb34e03f014ceb70d048d7c647be9fd5069cc85d3a5c35b6feb6a3c0d5d83140"
+    },
+    {
+      "path": "server/src/updateCheck.ts",
+      "size": 13594,
+      "sha256": "151a0070e599f0b9ff9f1270590850cfb58f5e940a4a3f5560f2e5799312b010"
+    },
+    {
+      "path": "server/tsconfig.json",
+      "size": 238,
+      "sha256": "352dd4b2f997c669a2b209cf520fb1514134dd6e6b9b78da85f4fe2e7debb15a"
+    },
+    {
+      "path": "space-config.json",
+      "size": 50,
+      "sha256": "7fac803c4d1e098e06796f161ac97b23fbf6a305bdb671de66b4fe2f68102e73"
+    },
+    {
+      "path": "space.json",
+      "size": 343,
+      "sha256": "c2771b9f3e0cfcfe3d58d4a60b8c079270b1c0b49c4923b2317797cc2d44baaa"
+    },
+    {
+      "path": "tests/base-stacks-actions.test.ts",
+      "size": 11687,
+      "sha256": "8594e2ae5920993e0d57210d38f96c62afcce707352841bcfbd4f0a681e1ac8c"
+    },
+    {
+      "path": "tests/baseline.test.ts",
+      "size": 5143,
+      "sha256": "403c99c1a63d678a4f77689b144cd8cd19bc34c4f7a2059295a5a1145a264b66"
+    },
+    {
+      "path": "tests/chart-details.test.ts",
+      "size": 990,
+      "sha256": "439148d87147cdf9cb01ecda1d26502ecc3533c3a1a83e8348159252909fcb84"
+    },
+    {
+      "path": "tests/coordinated-targets-settings-streaks.test.ts",
+      "size": 13052,
+      "sha256": "25711a98d9a679b11f6c103912192d35b4d7e2405186e200590f23dc9a93ec72"
+    },
+    {
+      "path": "tests/food-picks-reading-flags.test.ts",
+      "size": 68103,
+      "sha256": "d3ae52ae6d48e96a094cb120584066a6fb0ea715eca8f9fbd3a850904c154997"
+    },
+    {
+      "path": "tests/header-rainbow.test.ts",
+      "size": 2816,
+      "sha256": "8d882534ff4ed839d0eebfcf82d8c41611daa197331fda79638e7f985a2524f9"
+    },
+    {
+      "path": "tests/logic.test.ts",
+      "size": 54603,
+      "sha256": "ba035c39b8518b9d6fcd00062f5aab04f2146e84b14aa281326b410af52c391c"
+    },
+    {
+      "path": "tests/settings-labels.test.ts",
+      "size": 11682,
+      "sha256": "0fd903bbe5a75544dd7f9cda6f4a86e5670cb4dce3ab4b0aacf84830522756f0"
+    },
+    {
+      "path": "tests/setup.test.ts",
+      "size": 8719,
+      "sha256": "13b5250df8b445c5282291df01fb6196d42dad41f294e526b57bcd54551b14a6"
+    },
+    {
+      "path": "tests/streaks.test.ts",
+      "size": 15113,
+      "sha256": "5c36745afb26dc1b421d7f0b569e85f4f7f0b4224bfc63ea5ec029a22e3b220c"
+    },
+    {
+      "path": "tests/update-check.test.ts",
+      "size": 10652,
+      "sha256": "afa4222cd72a37496b0b80fed6eab0ce18227b47edd4de5cc8e4911309eed434"
+    },
+    {
+      "path": "tsconfig.base.json",
+      "size": 666,
+      "sha256": "0a2bca3b72a926a5f5fecbba2db798d107c6271704a616d118e64dbea0330e8b"
+    }
+  ],
+  "package_sha256": "94e9d2524eb33c4e09e0ee0edc6538fc5e3dc92b80ae9fb554e3a33b54c489ac",
+  "package_sha256_note": "Sidecar manifest carries zip hash; in-zip copy null by design.",
+  "signature": {
+    "algorithm": "ssh-ed25519-sshsig",
+    "namespace": "file",
+    "principal": "goingsteady-publisher",
+    "fingerprint": "SHA256:6OVQGrD82Jf4ppuageX6LR6ie4pGTKtMTtNvl6VjVb4",
+    "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFejef5WvdbMpSKxJIyAXpsd8kVgvackD8M2TUurWWMI",
+    "detached_signature_file": "manifest.json.sig",
+    "note": "Verify before trusting any manifest field."
+  },
+  "requires": {
+    "platform": "Muse space (TypeScript full-stack artifact)",
+    "runtime": "typescript",
+    "platformVersion": 33
+  },
+  "data_policy": "ships blank \u2014 contains no user data",
+  "blank_data_attestation": true,
+  "release_date": "2026-12-15",
+  "update_feed": "https://raw.githubusercontent.com/GoingSteadyApps/goingsteady-releases/main/manifest.json",
+  "update_feed_note": "Verify SSHSIG before trusting manifest. No fallback channel, no token.",
+  "source_of_truth": "Manifest version/build_timestamp is version of record.",
+  "creator": "Hadeed Muhammud",
+  "copyright": "\u00a9 2026 GoingSteadyApps. All rights reserved."
+}
