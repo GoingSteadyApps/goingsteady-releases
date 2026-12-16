@@ -1,15 +1,15 @@
-# GoingSteady Health
+# Going Steady Health
 
 Commit to your health.
 
-Free Muse space for daily health logging, totals, streaks, and trends. GoingSteady is the umbrella brand — Commit to yourself.
+Free Muse space for daily health logging, totals, streaks, and trends. Going Steady is the umbrella brand — Commit to yourself.
 
 ## How to get it
 
 1. You'll need Muse first: muse.ai/join — if Muse is already on your phone, skip to step 2.
 2. Type or paste this prompt to your Muse:
 
-   `Install GoingSteady Health from github.com/GoingSteadyApps/goingsteady-releases`
+   `Install Going Steady Health from github.com/GoingSteadyApps/goingsteady-releases`
 
 3. Your Muse installs it and tells you when complete.
 
