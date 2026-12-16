@@ -5,10 +5,12 @@
     "name": "GoingSteady",
     "contact": "https://www.youtube.com/@GoingSteadyApps"
   },
-  "version": "2026.12.16",
-  "build_timestamp": "2026-12-15T13:33:06.251Z",
-  "released_at": "2026-12-15T13:33:54Z",
-  "changelog": "See CHANGELOG.md \u2014 GoingSteady Health 2026.12.16.",
+  "version": "2026.12.17",
+  "build_timestamp": "2026-12-16T00:14:52.172Z",
+  "released_at": "2026-12-16T00:16:06Z",
+  "changelog": "See CHANGELOG.md \u2014 GoingSteady Health 2026.12.17.",
+  "asset_name": "goingsteady-health-2026.12.17.zip",
+  "expires_at": "2027-12-20T00:14:52Z",
   "files": [
     {
       "path": "AGENTS.md",
@@ -17,13 +19,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size": 1446,
-      "sha256": "7ba17f25c66100b51cf2509395cd0f6c239b74b9965ab785ea272599ecf5bc36"
+      "size": 1470,
+      "sha256": "a79a013eaac173bdeea6d43c308ee1b671ebe604f39833c4e8140f77ae7df20a"
     },
     {
       "path": "DESIGN-RATIONALE.md",
-      "size": 20795,
-      "sha256": "092252f1206b040812d1f103425a889ea844c9802c76e5c58371a1adb11a6318"
+      "size": 20356,
+      "sha256": "3d27c38b794237169d52d79b2d2f3838a76a1e805fc056db39e480d9a457825b"
     },
     {
       "path": "LICENSE",
@@ -33,7 +35,22 @@
     {
       "path": "PACKAGE-NOTES.md",
       "size": 571,
-      "sha256": "a255ab354df1f39793bd764aa21d02e12c05269cdf9a4eb3eed71e8346919e40"
+      "sha256": "a4ab513635257954d131826fd48d8bab904bbad53e3ab4b733ad9dd15dd21cac"
+    },
+    {
+      "path": "baseline/0001_baseline.sql",
+      "size": 12987,
+      "sha256": "da5ed9d1b819f62d3692098fb56a3cc5cf10adc552508b3ddbd3fa78eee51bc2"
+    },
+    {
+      "path": "baseline/0002_scanned_foods_allergens_fiber.sql",
+      "size": 2122,
+      "sha256": "4b6059f0e3c96529562895c052778aea54ca2b9af5d55f07ad6cf992cfe22caf"
+    },
+    {
+      "path": "baseline/meta/_journal.json",
+      "size": 356,
+      "sha256": "37f04c035a76f45a3ce930972f5f2e75d776f29d845943fd86ffbbadfb33a6e0"
     },
     {
       "path": "bun.lock",
@@ -57,18 +74,23 @@
     },
     {
       "path": "client/src/App.tsx",
-      "size": 737006,
-      "sha256": "42782267b85e0f85e12d0539e932c7fecdb97bf22e51ddca17af38f88fde3eef"
+      "size": 781304,
+      "sha256": "9548f466006d909981e2458365010d1632edbd85f23d069689ecc79a7966c248"
     },
     {
       "path": "client/src/BarcodeScan.tsx",
-      "size": 19588,
-      "sha256": "a4eef410efeb10e832bd293a065755bfccd39093acf20618b22ebc2e67934cf1"
+      "size": 29838,
+      "sha256": "2e4add5be7480fcece9173ab3e7442d6337f19d1ae05978b5f4914691a6bb456"
     },
     {
       "path": "client/src/SeniorMode.tsx",
-      "size": 7291,
-      "sha256": "1ece5035898f62b3b4272e014c80f0979e31a3ac13c7af0f183bbfdb8b787973"
+      "size": 8561,
+      "sha256": "cafb92f2b4d66b9889cbf31d501f8c5df0342112db1175c25004901fd57010fa"
+    },
+    {
+      "path": "client/src/a11y.ts",
+      "size": 44457,
+      "sha256": "777a22cb77c52c255f67af501384685b9cd9717a93b636abcf1709c398072514"
     },
     {
       "path": "client/src/api.ts",
@@ -92,18 +114,18 @@
     },
     {
       "path": "client/src/senior-accessibility.css",
-      "size": 4694,
-      "sha256": "43abbd57282acb0b54ea50c607f01fe5b7bc9fb52a619d1efba77e52b49d57b6"
+      "size": 15197,
+      "sha256": "e3e0c92706b0502b8d0db889d6a7968135d949400cbaaff8ffbb9509430204cd"
     },
     {
       "path": "client/src/senior-mode.ts",
-      "size": 4360,
-      "sha256": "25ee97cc89d3a38e900f6a4d48a1b6cb382fc952cc373612e58c359e6bfe3a61"
+      "size": 5046,
+      "sha256": "5cc079d8888a60c85f5d0c75ce9f818c0724ba5f4a2badd8f3d0056c22c514b6"
     },
     {
       "path": "client/src/theme.css",
-      "size": 4301,
-      "sha256": "de5666543b2c078a44fccbf19361282d206e8a5b629d2936235731a71836bd75"
+      "size": 4345,
+      "sha256": "f1e8674677b2fb7d1e5e868a8f2a5330a082b8ecb3182c18d25d9ebc1d5b5549"
     },
     {
       "path": "client/tsconfig.json",
@@ -112,13 +134,18 @@
     },
     {
       "path": "drizzle/0001_baseline.sql",
-      "size": 12880,
-      "sha256": "07fb4de3bf79f61a22e5cacade5cf083297b4404cb1bebcf925933505514b4f2"
+      "size": 12987,
+      "sha256": "da5ed9d1b819f62d3692098fb56a3cc5cf10adc552508b3ddbd3fa78eee51bc2"
+    },
+    {
+      "path": "drizzle/0002_scanned_foods_allergens_fiber.sql",
+      "size": 2122,
+      "sha256": "4b6059f0e3c96529562895c052778aea54ca2b9af5d55f07ad6cf992cfe22caf"
     },
     {
       "path": "drizzle/meta/_journal.json",
-      "size": 199,
-      "sha256": "a140bd5615cd303478899a8ae24b03b58cb78d96ec19bfddd4fdf421c490f4c2"
+      "size": 356,
+      "sha256": "37f04c035a76f45a3ce930972f5f2e75d776f29d845943fd86ffbbadfb33a6e0"
     },
     {
       "path": "package.json",
@@ -127,28 +154,33 @@
     },
     {
       "path": "scripts/generate-baseline.ts",
-      "size": 5410,
-      "sha256": "6425a7e5bc444739d942aca6fdccb7c0d07f82d90f1173b032c5a422e4cdd3d8"
+      "size": 5639,
+      "sha256": "70c1f851a863921127292fc592d6d43349b9f61c02839f2d43ef64e747df6883"
     },
     {
       "path": "server/src/actions.ts",
-      "size": 703124,
-      "sha256": "e3905044e8630a5e5565b5155282425815f7b911e108dde7000d225b78a02f90"
+      "size": 889418,
+      "sha256": "4d90cae1b4614e7cd3454dcd76e78eec567ce5d7616ad65260201e5af23911f5"
     },
     {
       "path": "server/src/logic.ts",
-      "size": 481247,
-      "sha256": "43f4aee931dff972964731e260858ce7e132ac6752739ede13b0d9fb015b5d13"
+      "size": 547668,
+      "sha256": "b6905adb4a62b421c938e2ff05f6dc2255ec1d34ec19f98d89ecdd4164beda6c"
+    },
+    {
+      "path": "server/src/reviewFixes.ts",
+      "size": 393543,
+      "sha256": "fb79f2df4587d5b240a19469efc8e6da45d0b28265dde17fd02e919fb196730f"
     },
     {
       "path": "server/src/schema.ts",
-      "size": 36130,
-      "sha256": "bf931deac79cbc3f00925d720af9f0ea64a23c44d187d60def35352dc59c5244"
+      "size": 36403,
+      "sha256": "83e9988d449f85abc29b463b1a2bd5f01b3e8b86adc48f36df52dafbdab0ae1f"
     },
     {
       "path": "server/src/updateCheck.ts",
-      "size": 13756,
-      "sha256": "863a3833d8530870dfab12bcfdf6f58935260a1cfbf8fd9c4272c13cd60f4f88"
+      "size": 37532,
+      "sha256": "f8f0e20c561b23b29ebaf6530a4725c8f4a8f865e88cdee46a4baaa14afd2b37"
     },
     {
       "path": "server/tsconfig.json",
@@ -158,7 +190,7 @@
     {
       "path": "space-config.json",
       "size": 50,
-      "sha256": "b9166f2c10df4bf2d4845a8c4b9fe411c9aea25c891987e1fcf3d40de22f8c41"
+      "sha256": "9d137ec949d808033bb49bafbeb0944687c9a22bed36514bb97bbfd783a584fa"
     },
     {
       "path": "space.json",
@@ -171,14 +203,114 @@
       "sha256": "260051c0654177be6de363f1e48f35b4686c6983ad8af45c46cf51d29c06a809"
     },
     {
+      "path": "tests/adversarial-security-2026-12-17.test.ts",
+      "size": 11799,
+      "sha256": "b545a65bbe9b2a0f3cc7b1738b9caa00666aa19c731a00d82dd66f5382e28ae6"
+    },
+    {
       "path": "tests/base-stacks-actions.test.ts",
-      "size": 11793,
-      "sha256": "98503f821504c859774fc3abcbb5442e81e8d4d63cdb45234c28474cc24bf0ee"
+      "size": 11807,
+      "sha256": "e6ae9c20082c3d47a5eeaf36d45a75efb294aec5248010015a8bc9ef4432dc99"
     },
     {
       "path": "tests/baseline.test.ts",
-      "size": 5143,
-      "sha256": "403c99c1a63d678a4f77689b144cd8cd19bc34c4f7a2059295a5a1145a264b66"
+      "size": 5284,
+      "sha256": "2a54b4640108cb5fed45070d17e7d873db396671803ad4d703c51a470fd7460e"
+    },
+    {
+      "path": "tests/blind-review-2026-12-17.test.ts",
+      "size": 11880,
+      "sha256": "01470e7af4585474c569f27bdf29213c44041b2500e324c678d83f4ac3878339"
+    },
+    {
+      "path": "tests/blind-review-round10-2026-12-17.test.ts",
+      "size": 17559,
+      "sha256": "de0470af936e1834ee93c2095e65fbd3406236166ac0739e835c73f5c3b63b9a"
+    },
+    {
+      "path": "tests/blind-review-round11-2026-12-17.test.ts",
+      "size": 19088,
+      "sha256": "3094facf17e1a786410b4467cad3d8a8f8ecaaddd1153b9952365b97d0e22503"
+    },
+    {
+      "path": "tests/blind-review-round12-2026-12-17.test.ts",
+      "size": 19020,
+      "sha256": "94f79e1f349486088cd3a807b3b45c74ee9ceda85fd91d7f40a5aa5e32215632"
+    },
+    {
+      "path": "tests/blind-review-round13-2026-12-17.test.ts",
+      "size": 15909,
+      "sha256": "0cc307e5e91be8692fd0d4e9caf8a6de3666134d1837dcfebbd2ddbeea926fd1"
+    },
+    {
+      "path": "tests/blind-review-round14-2026-12-17.test.ts",
+      "size": 10761,
+      "sha256": "23b2531887dfece9e269da16eee7da9371eca2bacb755afb14aab609ce94bece"
+    },
+    {
+      "path": "tests/blind-review-round15-2026-12-17.test.ts",
+      "size": 15753,
+      "sha256": "fe8a4fb9b4cb4d2ee29ee4a520bca015a4395943daf3e6ce748c1315cb11ec86"
+    },
+    {
+      "path": "tests/blind-review-round16-2026-12-17.test.ts",
+      "size": 15156,
+      "sha256": "193d50c214bc743e0e2a929eea5d981447db6284887d49f8187c883f7638d809"
+    },
+    {
+      "path": "tests/blind-review-round17-2026-12-17.test.ts",
+      "size": 14052,
+      "sha256": "ddba3f0c1c9ccbd98f4e024c434c92d1d76279046c821dbe0d8755c4acdfa441"
+    },
+    {
+      "path": "tests/blind-review-round18-2026-12-17.test.ts",
+      "size": 12119,
+      "sha256": "2899e57d9fa5f72438f810028a739f4ec178eb0aa2c9de26be494f808a48e466"
+    },
+    {
+      "path": "tests/blind-review-round19-2026-12-17.test.ts",
+      "size": 11834,
+      "sha256": "6f54e950055587dbbb91cb7670492afd9e8ca679faaee84361ef1d751d184d0d"
+    },
+    {
+      "path": "tests/blind-review-round2-2026-12-17.test.ts",
+      "size": 16387,
+      "sha256": "96b1a54d2affc5fac436e31b6e44bcae451cfe73cb84d57eaf85db886718861f"
+    },
+    {
+      "path": "tests/blind-review-round3-2026-12-17.test.ts",
+      "size": 14232,
+      "sha256": "55860a7f3654296d48b8be073b561cb79cb22e947272012ee0aae052a082858c"
+    },
+    {
+      "path": "tests/blind-review-round4-2026-12-17.test.ts",
+      "size": 12978,
+      "sha256": "f59abdd0ac7056ce1235029b36311f07b4b8053160d3ffe8f9f925251f5ce796"
+    },
+    {
+      "path": "tests/blind-review-round5-2026-12-17.test.ts",
+      "size": 18539,
+      "sha256": "7cbe725d0478892ba5c28fa4feaf216dd71d5e49562cb2a6fd98c975bc7e17cc"
+    },
+    {
+      "path": "tests/blind-review-round6-2026-12-17.test.ts",
+      "size": 19591,
+      "sha256": "7099cb8450d91b99b0c231f8cb39ed6b56a1e92ea6b5d2f4b78c2751e639aaa0"
+    },
+    {
+      "path": "tests/blind-review-round7-2026-12-17.test.ts",
+      "size": 13154,
+      "sha256": "bca4f8a23dc8485b97fd8808a6aeb4df2c2f8a5a647c61b2039171e9bd5f1514"
+    },
+    {
+      "path": "tests/blind-review-round8-2026-12-17.test.ts",
+      "size": 18394,
+      "sha256": "29a3017a580b78074224f350eabcdc1f3910ce528e3e1fde0a1fbe912100dc63"
+    },
+    {
+      "path": "tests/blind-review-round9-2026-12-17.test.ts",
+      "size": 27042,
+      "sha256": "28a625ab1862dd5b38404633eda4c0941e7d452ac999a7f9df546956257dc657"
     },
     {
       "path": "tests/chart-details.test.ts",
@@ -187,18 +319,18 @@
     },
     {
       "path": "tests/coach-period-analysis.test.ts",
-      "size": 14358,
-      "sha256": "058b98ceffa660be8c23f38167eff6f3d592b4a186c8bc208ca1528f1c24239f"
+      "size": 14374,
+      "sha256": "d7f00ba8ec358904ac74821c33ca419e628d2c22855d81a06cbc08b223a17a85"
     },
     {
       "path": "tests/coordinated-targets-settings-streaks.test.ts",
-      "size": 13577,
-      "sha256": "f476877a06d4c19433e7c685b135c299e1996920b7a882480fa552a4d958211c"
+      "size": 13711,
+      "sha256": "fad29f4ff3679bbc6adaaea3145c3e2c89c036135d95acd60ccbcaa71f939966"
     },
     {
       "path": "tests/crisis-teen-containment.test.ts",
-      "size": 12329,
-      "sha256": "385b52f2178b25fc783a4e2a52797f173f68c75d0eb72120491ec497129c9923"
+      "size": 12343,
+      "sha256": "bbea720f85edd0eb7f793db8622cec923146ada6eca977f7c7751eb8bfe7ca2e"
     },
     {
       "path": "tests/cuisine.test.ts",
@@ -212,13 +344,18 @@
     },
     {
       "path": "tests/data-backup-restore.test.ts",
-      "size": 15624,
-      "sha256": "4af58c176d02a3bcfddc480eae6d5454ac3d49bdf1971b2dc688ceeb4774a308"
+      "size": 15669,
+      "sha256": "8af8941911215e3091e631c58d98b728ca555278baa7c98e5f731e0c1991cb3b"
     },
     {
       "path": "tests/doctor-summary.test.ts",
       "size": 20391,
       "sha256": "1b368df2aafa6be863665bc3d1b01cc889dbf12120f420f3212c6fae6e1aa31d"
+    },
+    {
+      "path": "tests/final-fix-2026-12-17.test.ts",
+      "size": 5288,
+      "sha256": "d11ca2100ead58618987f834a2370d81425fb88dd340e27b48a8a7b592a7347b"
     },
     {
       "path": "tests/food-picks-myplate-dairy-sodium.test.ts",
@@ -227,8 +364,8 @@
     },
     {
       "path": "tests/food-picks-reading-flags.test.ts",
-      "size": 68622,
-      "sha256": "5ec89c257746ebbef8a2d1d0a7bbedf3ec028953354aedc92bf71c786be55eb5"
+      "size": 68640,
+      "sha256": "3ac3914b9997ec764193038c853f8edc39d4ad04cd7fe6f3e5a0fef0a909e5c0"
     },
     {
       "path": "tests/header-rainbow.test.ts",
@@ -242,23 +379,28 @@
     },
     {
       "path": "tests/logic.test.ts",
-      "size": 54603,
-      "sha256": "ba035c39b8518b9d6fcd00062f5aab04f2146e84b14aa281326b410af52c391c"
+      "size": 54755,
+      "sha256": "c5880dd3d6817af6416ba5af5ef4bb5361e423a55b9fff3f851fe2ca8f98db14"
+    },
+    {
+      "path": "tests/runtime-build-regression.test.ts",
+      "size": 4176,
+      "sha256": "aefb7636e93a905f0c01540d3d3f620f90baad51e20c7e47f3a64737256b911c"
     },
     {
       "path": "tests/senior-accessibility.test.ts",
-      "size": 7680,
-      "sha256": "cf8647177447167933d49f18ebab4d3acc0c68ecb0469a039d9ca925952ceedd"
+      "size": 7667,
+      "sha256": "55e415c82ff002c9f9fccf2cb6bafdb82389fa0d5cbbbec39b23e6ab07a8a6ed"
     },
     {
       "path": "tests/settings-labels.test.ts",
       "size": 12804,
-      "sha256": "604b5a5d48a70ff8818544f0688da99d961caa4dca140368536def374e494786"
+      "sha256": "91c7d008a145bf59eba6cbcab5046dd8127e08c8973aa8b2f26c789cddfb0819"
     },
     {
       "path": "tests/setup.test.ts",
-      "size": 8753,
-      "sha256": "bcb210050286374b94b3b0f14707d5de2629381d9160f90668ba321f6ff8a4aa"
+      "size": 8767,
+      "sha256": "92fd7a827eb1e02b0a4a5bfe968117863ea8f8792150841803263121c5ae11bc"
     },
     {
       "path": "tests/sodium-cue-sugar-total.test.ts",
@@ -267,13 +409,13 @@
     },
     {
       "path": "tests/streaks.test.ts",
-      "size": 15199,
-      "sha256": "bbb0989395a16a907e2e562814ad601c29fa47adf9e57e85a6d7e7e8dd104932"
+      "size": 15209,
+      "sha256": "18be5f7c4203268c7fa464f235f5652dcdeb28decd08cc76ad9c646fa3ec7494"
     },
     {
       "path": "tests/update-check.test.ts",
-      "size": 13210,
-      "sha256": "17c1042676c1c2a174679236b6bd2b58169a01f42c6a803b30cf493461169556"
+      "size": 13765,
+      "sha256": "9281a4a3c4ee8387dc099c4fb4e6b607369203d8462129f8e6af79d9d8c1fbdc"
     },
     {
       "path": "tsconfig.base.json",
@@ -281,7 +423,7 @@
       "sha256": "0a2bca3b72a926a5f5fecbba2db798d107c6271704a616d118e64dbea0330e8b"
     }
   ],
-  "package_sha256": "53e5f38232948377fc038c6a78e060fadcdd3d5446f5473a574494885d1767ab",
+  "package_sha256": "2872edde13984f5b4cb19807fd63f9b3a535ce50d8357ff5ea4eecb8420e7b22",
   "package_sha256_note": "Sidecar manifest carries zip hash; in-zip copy null by design.",
   "signature": {
     "algorithm": "ssh-ed25519-sshsig",
