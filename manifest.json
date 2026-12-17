@@ -5,12 +5,12 @@
     "name": "Going Steady",
     "contact": "https://www.youtube.com/@GoingSteadyApps"
   },
-  "version": "2026.12.19",
-  "build_timestamp": "2026-12-16T13:38:10.217Z",
-  "released_at": "2026-12-16T13:42:05Z",
-  "changelog": "See CHANGELOG.md \u2014 Going Steady Health 2026.12.19.",
-  "asset_name": "goingsteady-health-2026.12.19.zip",
-  "expires_at": "2027-12-20T13:38:10Z",
+  "version": "2026.12.20",
+  "build_timestamp": "2026-12-17T05:19:32.424Z",
+  "released_at": "2026-12-17T05:21:04Z",
+  "changelog": "See CHANGELOG.md \u2014 Going Steady Health 2026.12.20.",
+  "asset_name": "goingsteady-health-2026.12.20.zip",
+  "expires_at": "2027-12-21T05:19:32Z",
   "files": [
     {
       "path": "AGENTS.md",
@@ -19,8 +19,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size": 1000,
-      "sha256": "a60c26bfb972f27851b79c2e26a84fdf06cee2ac74bc3559bb969fc6acb7516f"
+      "size": 919,
+      "sha256": "aeefc596d1afc5a6d6dcd69098ed6d65c626e6996b56a0c6a6292c96f785a598"
     },
     {
       "path": "DESIGN-RATIONALE.md",
@@ -35,7 +35,7 @@
     {
       "path": "PACKAGE-NOTES.md",
       "size": 573,
-      "sha256": "3ad0b1b0e7f7ef388ca075ca25b5a26ca4a22cdf31004b405ca7cb44c75eaa7f"
+      "sha256": "5065cceea6d089c3525617339aef1fec53c077d991623c24321f70e865bcd149"
     },
     {
       "path": "baseline/0001_baseline.sql",
@@ -58,14 +58,19 @@
       "sha256": "042418de57cded25d411dcd0d74efdbfb5b8030959fb7097961d4a3c4778d9b5"
     },
     {
+      "path": "baseline/0005_coach_analysis_kind.sql",
+      "size": 426,
+      "sha256": "d00da3352f4800fd62fce08098541ab1cb6ef64d634aa4a00b980feb210630a1"
+    },
+    {
       "path": "baseline/meta/_journal.json",
-      "size": 635,
-      "sha256": "c9ff1c73f90e6efa375b1c042611920332c83be255786e442503bf1859d393e2"
+      "size": 782,
+      "sha256": "b021a8ef6dbc5503bc22680a7ac829269f51d04d9073132d6afd98dcf8457902"
     },
     {
       "path": "bun.lock",
       "size": 24024,
-      "sha256": "2ecc27c771d522537a3e63d4e7dfa107d32027ba2ab207493a08ca4f6276b8c4"
+      "sha256": "cba48120b419b95c27dad65d417d5b4160f691629562ecf2e4e7b40c9e55de5f"
     },
     {
       "path": "bunfig.toml",
@@ -84,8 +89,8 @@
     },
     {
       "path": "client/src/App.tsx",
-      "size": 886104,
-      "sha256": "423795d33255706a1976584e583222091743ceac9c4bfc0eab2eeb7d43c481c8"
+      "size": 920724,
+      "sha256": "a0c354f7ab3bbab59f2e91755d701edcb8bc911b1ece7277bc07665af8d9adc7"
     },
     {
       "path": "client/src/BarcodeScan.tsx",
@@ -111,6 +116,11 @@
       "path": "client/src/cuisine.ts",
       "size": 5843,
       "sha256": "5e2da912e7330d8256664798b5f63038c58e2469c5a5a352334465f86544e1e1"
+    },
+    {
+      "path": "client/src/gapFocus.ts",
+      "size": 3737,
+      "sha256": "444ef58d8f552c6689ba21820f9ed6b1beb0a4dce71995a6a87d14397fc2128b"
     },
     {
       "path": "client/src/globals.d.ts",
@@ -149,8 +159,8 @@
     },
     {
       "path": "client/src/theme.css",
-      "size": 4345,
-      "sha256": "f1e8674677b2fb7d1e5e868a8f2a5330a082b8ecb3182c18d25d9ebc1d5b5549"
+      "size": 5239,
+      "sha256": "bcd2694a07ca800c56d86f7d859267e37235cd48d472fdbe0d1c662c064c375c"
     },
     {
       "path": "client/tsconfig.json",
@@ -178,9 +188,14 @@
       "sha256": "042418de57cded25d411dcd0d74efdbfb5b8030959fb7097961d4a3c4778d9b5"
     },
     {
+      "path": "drizzle/0005_coach_analysis_kind.sql",
+      "size": 426,
+      "sha256": "d00da3352f4800fd62fce08098541ab1cb6ef64d634aa4a00b980feb210630a1"
+    },
+    {
       "path": "drizzle/meta/_journal.json",
-      "size": 635,
-      "sha256": "c9ff1c73f90e6efa375b1c042611920332c83be255786e442503bf1859d393e2"
+      "size": 782,
+      "sha256": "b021a8ef6dbc5503bc22680a7ac829269f51d04d9073132d6afd98dcf8457902"
     },
     {
       "path": "package.json",
@@ -189,13 +204,13 @@
     },
     {
       "path": "scripts/generate-baseline.ts",
-      "size": 5983,
-      "sha256": "6002625c2847c9dce885fedce6eb2819e96efc818310c49b0d68af5166bf8cac"
+      "size": 6882,
+      "sha256": "f4cc053aaab146449d318a9b68b0038022d81bca60bb0cc10502e75e3d040189"
     },
     {
       "path": "server/src/actions.ts",
-      "size": 967309,
-      "sha256": "a20aad4bf009daeaa580d83ac6e93a875378f349874262ad91c8d6dc935fcdf3"
+      "size": 992745,
+      "sha256": "8fc69fcc50ef49c9f122cc2da39cd014777878d2d7dbde82d2edca907fb63d81"
     },
     {
       "path": "server/src/globals.d.ts",
@@ -209,13 +224,13 @@
     },
     {
       "path": "server/src/logic.ts",
-      "size": 607112,
-      "sha256": "590f313915570e72ef55cb713a2983d469d249f366ebab2cb224f76e0deed554"
+      "size": 624345,
+      "sha256": "73d1e5e1aaae78ee0696ea2ff693401d199832f779085cc7e4698dcf97b0b73a"
     },
     {
       "path": "server/src/reviewFixes.ts",
-      "size": 401057,
-      "sha256": "f3dbef62fe8355ca04920fbf3dcfc0d99c27361c733e407bc56b18b6d1fcee7e"
+      "size": 418848,
+      "sha256": "f02c8361ce71b1355616c32250a43834d1f5db3447d6400c7ca75ae8acf80d90"
     },
     {
       "path": "server/src/schema.ts",
@@ -235,7 +250,7 @@
     {
       "path": "space-config.json",
       "size": 50,
-      "sha256": "861a8b03bd37eccbfbc96150c496501596cfd1f738828404da027201009e0982"
+      "sha256": "bc723d18aad29ec752ad1b714f4ec9c074441499dc4a17d173db6fdecd755027"
     },
     {
       "path": "space.json",
@@ -259,13 +274,13 @@
     },
     {
       "path": "tests/baseline.test.ts",
-      "size": 5674,
-      "sha256": "bc05250a217b6f32628a36d960f7fb8cb0d4d495045d873dfbbece6ea971bb36"
+      "size": 5789,
+      "sha256": "f41062bb83cf9627d6aabfc3b936f8b383952c3de0fbd15945c93ab5ed1e959f"
     },
     {
       "path": "tests/blind-review-2026-12-17.test.ts",
       "size": 11880,
-      "sha256": "1435ef66d360ab2fea2515b01c4133a81dc7d5793f4db49e12db6af703395f21"
+      "sha256": "c89eee539727ddf1fe4434ca633353d4871dff8028a373651f572558d6a675e0"
     },
     {
       "path": "tests/blind-review-2026-12-18.test.ts",
@@ -274,13 +289,13 @@
     },
     {
       "path": "tests/blind-review-blockers-2026-12-19.test.ts",
-      "size": 9315,
-      "sha256": "70934e57200c6d1fe0164b9eed7881f172b9e5c581a066aff7c3a0ae88a5d06d"
+      "size": 9312,
+      "sha256": "32432291caaa4ff3be3fb0fba74e187a1d3d709c90643210d9859f254b575894"
     },
     {
       "path": "tests/blind-review-round10-2026-12-17.test.ts",
-      "size": 17748,
-      "sha256": "a1272148d5c9201ff04e1bb0176295d0163ef1090196d265fbc0d852262076ce"
+      "size": 17823,
+      "sha256": "17c34409a3ab0546764c191f1476e29953dad5db0ae8c096ad3cba36cb3f215f"
     },
     {
       "path": "tests/blind-review-round11-2026-12-17.test.ts",
@@ -344,13 +359,13 @@
     },
     {
       "path": "tests/blind-review-round5-2026-12-17.test.ts",
-      "size": 18760,
-      "sha256": "95b999c4fb83a5de8f3014a2d392c4902aa885b412f6ba34aa9c72b9e0c283d1"
+      "size": 18835,
+      "sha256": "e393fb02ace6e353f181d2ea78bfb05b0d3bd5cb7186751d835048a7ac96c77b"
     },
     {
       "path": "tests/blind-review-round6-2026-12-17.test.ts",
-      "size": 19781,
-      "sha256": "7ef49d304e13df7afa1be1ee8a148cdf0e1203283a7575e12e844b7281aa019e"
+      "size": 19856,
+      "sha256": "94b32801e9ac171c7d58cd1eaa12db224fb58b7a586124740e5b4d9dc4c5972c"
     },
     {
       "path": "tests/blind-review-round7-2026-12-17.test.ts",
@@ -380,27 +395,37 @@
     {
       "path": "tests/coach-period-analysis.test.ts",
       "size": 14374,
-      "sha256": "2f9fbae690c0623e9333dac22374790f9176790829971f92cea48bd18ff01f88"
+      "sha256": "be9de0cb43386176c2300b5677650fa964497d8ea2f6bb840df7c1237b932f5d"
+    },
+    {
+      "path": "tests/coach-targets-collapsed-2026-12-16.test.ts",
+      "size": 4412,
+      "sha256": "f32ffd8304996643a5916a077fe4e8c13dc2d662e4d5787e17a47a6a6db59078"
     },
     {
       "path": "tests/coach-targets-symptom-parity-2026-12-19.test.ts",
       "size": 23259,
-      "sha256": "32926ec6cadb2bf859426d3b33e0514a2ac7840c13b0244ea7e9273116863c41"
+      "sha256": "02126cff3f044a396e368bf1af50d8dd87cf24936088352971887a811faabba7"
     },
     {
       "path": "tests/consistency-efficiency-2026-12-19.test.ts",
       "size": 7566,
-      "sha256": "d2fa61af1585fbaee0c90a1b459abe48cfa83d6f52f7a35f266161f86b5fe394"
+      "sha256": "b13528802f9324476184d91d1934a3328aa7aee808a82d5a42e145e00f1c735e"
     },
     {
       "path": "tests/coordinated-targets-settings-streaks.test.ts",
-      "size": 13713,
-      "sha256": "a83ecd87c793c29480e1f0368ab0ebf1c9759c81f655e779b9ef3be041d229eb"
+      "size": 13706,
+      "sha256": "4bf7fd83fa43281832c122fab0214683f3016abaaa63aba0da2b22762b513a96"
+    },
+    {
+      "path": "tests/crisis-food-context-2026-12-16.test.ts",
+      "size": 9254,
+      "sha256": "cab048c886f37d052f8a6cd965a26e23a0d8f5089299c0881e8045d37657bf93"
     },
     {
       "path": "tests/crisis-teen-containment.test.ts",
-      "size": 12343,
-      "sha256": "bbea720f85edd0eb7f793db8622cec923146ada6eca977f7c7751eb8bfe7ca2e"
+      "size": 13378,
+      "sha256": "bbb1cfe4e42fdd2c8b1fe96838b81ca43f63364d647808ec6a72fd99619e26fe"
     },
     {
       "path": "tests/cuisine.test.ts",
@@ -414,18 +439,23 @@
     },
     {
       "path": "tests/data-backup-restore.test.ts",
-      "size": 17218,
-      "sha256": "770b66be706af5ffae05816190d3afeb455daaa497f975151a59e68ec85fca98"
+      "size": 19194,
+      "sha256": "7458f3ffe3d2cb55173b21f4c4b6fe3cfe0bcdbed002219420348daa6ea5b2b9"
     },
     {
       "path": "tests/display-name-going-steady-2026-12-18.test.ts",
-      "size": 7063,
-      "sha256": "42648786d9ed6f9b135ba05299560bdca3147b9bd32decea2bcce773ec3b719c"
+      "size": 7213,
+      "sha256": "0b77fabd66bd285096c0f3b09515bf16fb0760d54afc7e2a2e27c609c8c4724b"
     },
     {
       "path": "tests/doctor-summary.test.ts",
       "size": 20391,
       "sha256": "1b368df2aafa6be863665bc3d1b01cc889dbf12120f420f3212c6fae6e1aa31d"
+    },
+    {
+      "path": "tests/expanded-section-no-header-bleed-2026-12-16.test.ts",
+      "size": 3980,
+      "sha256": "4e139827220bc864fddb94719f920a37d573b9f680023fa9c8b82f219038f86a"
     },
     {
       "path": "tests/final-fix-2026-12-17.test.ts",
@@ -450,7 +480,7 @@
     {
       "path": "tests/health-import-settings-groups-2026-12-18.test.ts",
       "size": 15268,
-      "sha256": "a527d1a4d5cab1c41d67a361a7fa7da2197e109a2bd4c8e4bb260a3c8de7d66c"
+      "sha256": "52bbffc6113725974453efe8606fcec58c8823329718b075c5e03123d145d36d"
     },
     {
       "path": "tests/history-journal.test.ts",
@@ -461,6 +491,11 @@
       "path": "tests/imported-days-my-logs-2026-12-19.test.ts",
       "size": 17931,
       "sha256": "2e0b0559f77932ffcdaf6ca1a219b84aaa5a7974fa5e9403cb8c8627d718bfb7"
+    },
+    {
+      "path": "tests/intake-status-gap-closers-2026-12-16.test.ts",
+      "size": 8642,
+      "sha256": "e1da7fe19866bfae43b7b7736a35db2a4fe1f570ac2f3e4c3a11094b4a9f5275"
     },
     {
       "path": "tests/journey-clarity.test.ts",
@@ -483,9 +518,29 @@
       "sha256": "8581c5f3b21a1a643a3751e1e7e92e13438e9c31e569710df0c5e0f8ce41949d"
     },
     {
+      "path": "tests/ordinary-phrase-false-trigger-battery-2026-12-16.test.ts",
+      "size": 7839,
+      "sha256": "fa1fba4cedb41148a4c0d1910c5c78a04c237f7df2539e4703436276317bf485"
+    },
+    {
+      "path": "tests/quick-camera-food-log-2026-12-16.test.ts",
+      "size": 14998,
+      "sha256": "4850d8509a0a54270b01b599bcc75777066bb3c234d9a0100b7469c14a93bbf9"
+    },
+    {
       "path": "tests/runtime-build-regression.test.ts",
       "size": 4176,
       "sha256": "aefb7636e93a905f0c01540d3d3f620f90baad51e20c7e47f3a64737256b911c"
+    },
+    {
+      "path": "tests/safety-blockers-2026-12-20.test.ts",
+      "size": 12814,
+      "sha256": "571e766511e75327aa627814f353df463a28efdd1d0ccac33226c62b3dfce21d"
+    },
+    {
+      "path": "tests/section-chevron-top-2026-12-16.test.ts",
+      "size": 5435,
+      "sha256": "8602f5fec88845dc8c03aae6c60cbff86439e7b00fe61663b87ad9affccfd576"
     },
     {
       "path": "tests/senior-accessibility.test.ts",
@@ -495,17 +550,22 @@
     {
       "path": "tests/settings-labels.test.ts",
       "size": 13397,
-      "sha256": "130eb57e779b13e6f60aff06577f49cd4d7664f38113046942d14a2173cb9017"
+      "sha256": "a5ead70db87f2cea90667401d1f5d835ef38548b03e83de2dd6b02d66e4a515f"
+    },
+    {
+      "path": "tests/setup-front-door-own-only.test.ts",
+      "size": 3112,
+      "sha256": "8cc9ebde67ab8eef7e6b214d701707db0a3649353a46c51d5cdee32988a6c27a"
     },
     {
       "path": "tests/setup.test.ts",
-      "size": 8782,
-      "sha256": "aa69260483e1011a1ee1d2096b861342af859938bf21a2b5191bcfb993b3f3e4"
+      "size": 8797,
+      "sha256": "3b32ab618dad683a1f9a9e103eaa553c3a82381ced70603d7e41b69372d09d6f"
     },
     {
       "path": "tests/sodium-cue-sugar-total.test.ts",
-      "size": 18561,
-      "sha256": "4b082baef818b7cd8c6cd17f33b5f24f200527cc4fb872c69d19b4308f77c6f8"
+      "size": 18620,
+      "sha256": "f44fec66226285136ade6ced8ef1ff85935ae1b0f19bebc47965fc8aedd121b9"
     },
     {
       "path": "tests/streaks.test.ts",
@@ -515,7 +575,7 @@
     {
       "path": "tests/symptoms-2026-12-19.test.ts",
       "size": 18291,
-      "sha256": "16180cb13df1e39d0203bae69163e6169f15d3cfaebedecf0a13d9723dcc7641"
+      "sha256": "7d1bb0732e49820811e45d9e42be94d7de43470c4d361fddaef934f380da1446"
     },
     {
       "path": "tests/tidy-targets-weekly-2026-12-19.test.ts",
@@ -524,8 +584,8 @@
     },
     {
       "path": "tests/update-check.test.ts",
-      "size": 13769,
-      "sha256": "dee4fc5323a5175642ef43c0922ef772775e8a5d512e9fb305b107c3a4278592"
+      "size": 14048,
+      "sha256": "cb6ee5e07486413ee3abbc442f8d535cad3a6154fa80aad4d1b77e240c3d43f8"
     },
     {
       "path": "tsconfig.base.json",
@@ -533,7 +593,7 @@
       "sha256": "0a2bca3b72a926a5f5fecbba2db798d107c6271704a616d118e64dbea0330e8b"
     }
   ],
-  "package_sha256": "159da9a0d48d376856348e715687535c92df2f293dd304200f1d2b8950b130b0",
+  "package_sha256": "cc492d586290420f5efd4c245d1e8aac4a56d37e52e4b6f47ae122e5e3ee34ab",
   "package_sha256_note": "Sidecar manifest carries zip hash; in-zip copy null by design.",
   "signature": {
     "algorithm": "ssh-ed25519-sshsig",
@@ -551,7 +611,7 @@
   },
   "data_policy": "ships blank \u2014 contains no user data",
   "blank_data_attestation": true,
-  "release_date": "2026-12-16",
+  "release_date": "2026-12-17",
   "update_feed": "https://raw.githubusercontent.com/GoingSteadyApps/goingsteady-releases/main/manifest.json",
   "update_feed_note": "Verify SSHSIG before trusting manifest. No fallback channel, no token.",
   "source_of_truth": "Manifest version/build_timestamp is version of record.",
