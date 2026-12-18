@@ -13,7 +13,7 @@ Free Muse space for daily health logging, totals, streaks, and trends. Going Ste
 
 3. Your Muse installs it and tells you when complete.
 
-Setup walkthrough: https://youtu.be/V0EF-Wakyqw
+Setup walkthrough: https://youtu.be/cinxb1dBQgk
 
 Packages ship blank, with no personal data. Updates use the signed manifest in this repository; verify `manifest.json.sig` before trusting manifest fields.
 
