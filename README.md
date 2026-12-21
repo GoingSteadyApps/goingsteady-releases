@@ -38,7 +38,7 @@ Going Steady Health is for adults 19+. Enter your real age.
   a few minutes, you can leave and come back." No slug, folder, or
   error narration unless install actually fails.
 
-Current release: 2026.12.20.3 (`goingsteady-health-2026.12.20.3.zip`). Updates are checked only with
+Current release: 2026.12.20.4 (`goingsteady-health-2026.12.20.4.zip`). Updates are checked only with
 your consent, against the signed `manifest.json` in this repo
 (publisher fingerprint SHA256:6OVQGrD82Jf4ppuageX6LR6ie4pGTKtMTtNvl6VjVb4).
 Created by Hadeed Muhammud. © 2026 GoingSteadyApps. All rights reserved.
