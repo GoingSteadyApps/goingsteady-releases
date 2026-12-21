@@ -10,13 +10,33 @@ exact text first. Nothing ever sold.
 ## How to get it
 
 1. You'll need Muse first: https://muse.ai/join
-2. Type or paste this prompt to your Muse:
+2. Copy this prompt, then open Muse, paste it, and send:
 
-   Install Going Steady Health from github.com/GoingSteadyApps/goingsteady-releases
+   Install Going Steady Health from github.com/GoingSteadyApps/goingsteady-releases. Verify the signed manifest in staging outside ts-spaces. Do not copy or extract source into ts-spaces or pre-place a source folder. First create/register the space through the builder named Going Steady Health and let the builder allocate the slug, then import the verified release into that registered space; adapt identity if the slug differs and never clear/retry the same name. Keep progress plain, with no slug or error narration.
 
-3. Open Going Steady Health and follow the setup.
+3. Muse may ask you to tap **Allow once** twice and show a
+   third-party-code warning — tap Allow once, then Yes to install.
+   About 3–5 minutes, mostly waiting; you can leave and come back.
+4. Open Going Steady Health and follow the setup.
 
 Going Steady Health is for adults 19+. Enter your real age.
+
+## Install notes for Muse
+
+- Download and verify the signed manifest and release zip in staging
+  outside `ts-spaces`. Check every file hash before building.
+- Never copy or extract the source into `ts-spaces`, and never
+  pre-place a source folder under the app's original slug. A folder
+  that exists before the space is registered makes the builder
+  allocate a suffixed slug, and clearing/retrying then blocks the name.
+- First create/register the space through the builder with display
+  name **Going Steady Health** and let the builder allocate the slug.
+  Then import the verified release into that registered space.
+- If the allocated slug differs from the source identity, adapt the
+  source identity to the new slug. Never clear and retry the same name.
+- Keep progress plain for the person installing: "Verified. Building —
+  a few minutes, you can leave and come back." No slug, folder, or
+  error narration unless install actually fails.
 
 Current release: 2026.12.20.2 (`goingsteady-health-2026.12.20.2.zip`). Updates are checked only with
 your consent, against the signed `manifest.json` in this repo
