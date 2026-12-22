@@ -1,8 +1,9 @@
 # Going Steady Health
 
-A no-cost health app: log less, decide better. My Logs, Log it, Assistant,
-Should I have this?, Tandem, and App Settings in one place. General
-education and personal tracking only — not medical advice.
+A no-cost health app: log less, decide better. No ads, no trial, no
+paywall. My Logs, Log it, Assistant, Should I have this?, Tandem, and
+App Settings in one place. General education and personal tracking
+only — not medical advice.
 
 If you share logs with your doctor, you choose what to share. You see
 exact text first. Nothing ever sold.
@@ -12,7 +13,7 @@ exact text first. Nothing ever sold.
 1. You'll need Muse first: https://muse.ai/join
 2. Copy this prompt, then open Muse, paste it, and send:
 
-   Install Going Steady Health from github.com/GoingSteadyApps/goingsteady-releases. Verify the signed manifest in staging outside ts-spaces. Do not copy or extract source into ts-spaces or pre-place a source folder. First create/register the space through the builder named Going Steady Health and let the builder allocate the slug, then import the verified release into that registered space; adapt identity if the slug differs and never clear/retry the same name. Keep progress plain, with no slug or error narration.
+   Install Going Steady Health from github.com/GoingSteadyApps/goingsteady-releases. Verify the signed manifest in staging outside ts-spaces before trusting any manifest field: publisher fingerprint must be SHA256:6OVQGrD82Jf4ppuageX6LR6ie4pGTKtMTtNvl6VjVb4, principal goingsteady-publisher, namespace file — stop and do not install on any mismatch. Do not copy or extract source into ts-spaces or pre-place a source folder. First create/register the space through the builder named Going Steady Health and let the builder allocate the slug, then import the verified release into that registered space; adapt identity if the slug differs and never clear/retry the same name. Keep progress plain, with no slug or error narration.
 
 3. Muse may ask you to tap **Allow once** twice and show a
    third-party-code warning — tap Allow once, then Yes to install.
@@ -24,7 +25,16 @@ Going Steady Health is for adults 19+. Enter your real age.
 ## Install notes for Muse
 
 - Download and verify the signed manifest and release zip in staging
-  outside `ts-spaces`. Check every file hash before building.
+  outside `ts-spaces`. Fail closed: build `allowed_signers` from the
+  pinned publisher key, verify with
+  `ssh-keygen -Y verify -I goingsteady-publisher -n file`, and compare
+  the fingerprint to
+  `SHA256:6OVQGrD82Jf4ppuageX6LR6ie4pGTKtMTtNvl6VjVb4` before trusting
+  any manifest field. Check the package hash and every file hash
+  before building. Stop on any mismatch — do not install.
+- Verify before extraction. The in-zip manifest's
+  `package_sha256: null` is expected; the signed feed manifest is the
+  one that attests to the package.
 - Never copy or extract the source into `ts-spaces`, and never
   pre-place a source folder under the app's original slug. A folder
   that exists before the space is registered makes the builder
