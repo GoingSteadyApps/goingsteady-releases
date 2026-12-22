@@ -5,12 +5,12 @@
     "name": "Going Steady",
     "contact": "https://www.youtube.com/@GoingSteadyApps"
   },
-  "version": "2026.12.20.5",
-  "build_timestamp": "2026-12-22T00:42:00Z",
-  "released_at": "2026-12-22T00:42:00Z",
-  "changelog": "See CHANGELOG.md \u2014 Going Steady Health 2026.12.20.5.",
-  "asset_name": "goingsteady-health-2026.12.20.5.zip",
-  "expires_at": "2027-12-27T00:42:00Z",
+  "version": "2026.12.20.6",
+  "build_timestamp": "2026-12-22T01:47:48Z",
+  "released_at": "2026-12-22T01:47:48Z",
+  "changelog": "See CHANGELOG.md \u2014 Going Steady Health 2026.12.20.6.",
+  "asset_name": "goingsteady-health-2026.12.20.6.zip",
+  "expires_at": "2027-12-27T01:47:48Z",
   "files": [
     {
       "path": "AGENTS.md",
@@ -19,8 +19,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size": 3288,
-      "sha256": "83ec91abb0ddb5cda801d71f93bad5934d3c71d39bdf8e3fbcacaf6c0768d2b1"
+      "size": 1664,
+      "sha256": "de094d9a4bb6bdd413fd02009bcb56b19c3a00ec44fd497d246cc64a8e215d8b"
     },
     {
       "path": "DESIGN-RATIONALE.md",
@@ -34,8 +34,8 @@
     },
     {
       "path": "PACKAGE-NOTES.md",
-      "size": 728,
-      "sha256": "94bbe1f1e94f6f4637d76b53a264474805fbb99b5cae6ade244104f4d45f8e98"
+      "size": 683,
+      "sha256": "1fab4a00f3737978e1b00d164e22c2a949eee5c7979e5283eab45309b2c05875"
     },
     {
       "path": "baseline/0001_baseline.sql",
@@ -124,8 +124,8 @@
     },
     {
       "path": "client/src/App.tsx",
-      "size": 1234354,
-      "sha256": "13c310978ddafe0bebcd2dbf714af590331e3c741edcc380e0e5b70b76eaf67a"
+      "size": 1234884,
+      "sha256": "25dbd38081302ca2882dff25de6c008aa920b27691b5657a8992e1741342b445"
     },
     {
       "path": "client/src/BackButton.tsx",
@@ -199,8 +199,8 @@
     },
     {
       "path": "client/src/accessibility.css",
-      "size": 26923,
-      "sha256": "0d4c0d92a73c42b62cd4241cf7596b686fcdb1d61953615d626795b89d641fc5"
+      "size": 27435,
+      "sha256": "b8e0172649157ac94fcad00691d612d3b5346ad28a7b8fa226be330cc8b7818f"
     },
     {
       "path": "client/src/api.ts",
@@ -264,8 +264,8 @@
     },
     {
       "path": "client/src/theme.css",
-      "size": 14414,
-      "sha256": "086fa50801b7942c37ea3c752dde6339d6119f07db26b3455bf31d3aa14bb2a4"
+      "size": 15550,
+      "sha256": "28f8defb46404a1ebcf6166c320a1faeea9425177155f616410e609ba5e23bca"
     },
     {
       "path": "client/tsconfig.json",
@@ -344,8 +344,8 @@
     },
     {
       "path": "server/src/actions.ts",
-      "size": 1064444,
-      "sha256": "eec83397bae60db9c86e1106de4a9dbf6753c77252c0051a5c2e3db548cab185"
+      "size": 1064994,
+      "sha256": "43ba1e196a06e1aef55d21d7337b22bb0f93fe99284ecf6a2b86f5ded7dab2ff"
     },
     {
       "path": "server/src/backup.ts",
@@ -450,7 +450,7 @@
     {
       "path": "space-config.json",
       "size": 46,
-      "sha256": "88344e54b9b69c1f9a15c7a082228aa650efba350d91c997ea0a69c23cc1fb9f"
+      "sha256": "935ae3b2b3e1df00887703520de53aa4c4a2f5233b0346f8461efedc995626a1"
     },
     {
       "path": "space.json",
@@ -460,12 +460,12 @@
     {
       "path": "tests/add-to-calendar-next-visit.test.ts",
       "size": 13393,
-      "sha256": "75cfe9cb7bd56d00809f0c935b4271fc53c2c4edaaa1aabc9073bfb09deb5355"
+      "sha256": "f5f352162c4913434254ef4f421f8b7c1b3620d664d9c17fbf700cdc7d4d30c5"
     },
     {
       "path": "tests/added-sugar-what-helps-me-2026-12-19.test.ts",
       "size": 14713,
-      "sha256": "7757b9619b73795739c47425f5606bd047de5f978efe1d41907f2277064c6697"
+      "sha256": "5016096986a8fb4f5fc107daa8017cc414bc8c993ff757d25fa2b42ee78c417f"
     },
     {
       "path": "tests/adult-p0-safety.test.ts",
@@ -480,22 +480,22 @@
     {
       "path": "tests/app-settings-door-description-2026-12-21.test.ts",
       "size": 1921,
-      "sha256": "17d33b6709f0fe666ebe2171750795bb8651fd199ebdbe444b212a021331d01d"
+      "sha256": "bf9a9419dd52798e7c42297439ec0b8d472b7fa26a3256bf9c6adcf84270ca6f"
     },
     {
       "path": "tests/ask-coach-mic-2026-12-19.test.ts",
       "size": 8932,
-      "sha256": "bb7c8a541128691b257033218f34c86a9734b63039830dc49ee88ffe87f6a68b"
+      "sha256": "83899b24a124ea4f9dfe096b12dee3dd08f96ccd0c8038ec42d7583d3e917c6a"
     },
     {
       "path": "tests/assistant-tabs-readable-2026-12-21.test.ts",
       "size": 6482,
-      "sha256": "de1724daee2a960972b21e7e61d66594dced4230da95d7c488dea60a926db03d"
+      "sha256": "8abd7a2c069c81f16ba60daf51d1dddc9aa698ae1b2c61547fca3bf417be6a95"
     },
     {
       "path": "tests/ate-healthy-outline-apple-2026-12-19.test.ts",
       "size": 2310,
-      "sha256": "c227d8422be13e6259b21891a3bb0eabd3c185b9925f8f310d3ae483e06feba5"
+      "sha256": "d9419d0593583f7e7104306fc2e9c2d75b31b2aec1cc01d4033eb6d6ad29404e"
     },
     {
       "path": "tests/axis-labels-2026-12-19.test.ts",
@@ -505,7 +505,7 @@
     {
       "path": "tests/backup-restore.test.ts",
       "size": 6551,
-      "sha256": "bb616e337e07ece4656b674df35e498c3c456d66e1f6c597c2c56f6c10240e7f"
+      "sha256": "c1a3a32e8848577bd7425a1e7efdd269fbef5633df20761369dae393ff2915e4"
     },
     {
       "path": "tests/base-stacks-actions.test.ts",
@@ -515,12 +515,12 @@
     {
       "path": "tests/baseline-journal-export-regression.test.ts",
       "size": 6745,
-      "sha256": "cab8ae40d9fcf8477de2dbe64878c230567b0116930f224c663b571cfcdebfe6"
+      "sha256": "b2db93e34acbae31b73a29a152b96b14f2d91f0719ce21126a2fcaaefdb5e7e1"
     },
     {
       "path": "tests/baseline-subtabs-2026-12-19.test.ts",
       "size": 1697,
-      "sha256": "ba9db7e39207d30909a2ac8fb2ae9c927be6f99c09b29dcf2c96f149793d139b"
+      "sha256": "eac726fd0234f299c6ee66a346f099447b011a82808b3728434b7df2de3b4794"
     },
     {
       "path": "tests/baseline.test.ts",
@@ -530,22 +530,22 @@
     {
       "path": "tests/big-four-streaks-off-plan-kill-2026-12-18.test.ts",
       "size": 10334,
-      "sha256": "253a4c87259f41050415c65d216103757be83a3c844d06dae9e78f60ce2087af"
+      "sha256": "349aa994126aefcb0d021862c2cac43e3c05de49c743d961d3e2d36703668e08"
     },
     {
       "path": "tests/big-four-text-number-spacing-2026-12-19.test.ts",
       "size": 1563,
-      "sha256": "7527d83f7597888b4569d4f196115f09b11e0e8a6a636229af24633c1a1064e1"
+      "sha256": "e8938241aa60980dd823975a3eba42cd0841997b7dbd2efd0a751e336f6c620b"
     },
     {
       "path": "tests/big-four-tile-tap-targets-2026-12-19.test.ts",
       "size": 10035,
-      "sha256": "40db93fa599115901467d34f5cb29379f3a5d90f2cdd4aa4bd2d74e1fd4004f1"
+      "sha256": "38276073f2cda90a46b778e160a12b88510d64e44056cc48a8222c15d164755f"
     },
     {
       "path": "tests/blind-review-2026-12-17.test.ts",
       "size": 12302,
-      "sha256": "15d592002f00e97d531d07b9f8ddf147576c90f15b594e3ca094d4f08aaf1f19"
+      "sha256": "362827eda187232c6c6fcaf4bfec233d5b715a1dadcc5679dc096e753cfbe056"
     },
     {
       "path": "tests/blind-review-2026-12-18-deployment.test.ts",
@@ -555,17 +555,17 @@
     {
       "path": "tests/blind-review-blockers-2026-12-19.test.ts",
       "size": 11112,
-      "sha256": "9cde805861d05c38978983f8f8f01cc3a9844cc1aace5db538b11492e4fd0fcc"
+      "sha256": "0c144b5ec8df7fd3b3bc1463a347483dbddc2a540d8d517fa4e05d9ee372f1ae"
     },
     {
       "path": "tests/blind-review-blockers-2026-12-20.test.ts",
       "size": 25461,
-      "sha256": "5a606e60dacd2c52fe4fde3a20da18bd6783c5dd95ffd1fe903c1189454906d4"
+      "sha256": "f68b2d01e5c604127c88eafa55b30f4d0e27de359c3330bb11e31e97f6e556ed"
     },
     {
       "path": "tests/blind-review-p1-2026-12-18.test.ts",
       "size": 20545,
-      "sha256": "9eb4533f40a5f63e190ea0d3baf5968e3c0b062d0f09d95f82b49d1b7859b16a"
+      "sha256": "9ee51c5ceaa4e9dbf356503930b2c6b48032168d8b76911d0eef35afb9493ced"
     },
     {
       "path": "tests/blind-review-round10-2026-12-17.test.ts",
@@ -670,32 +670,32 @@
     {
       "path": "tests/blind-ui-panel-musts-2026-12-19.test.ts",
       "size": 9463,
-      "sha256": "8d1d2ac60d9862545e79020bef0cba4e8b9180feac9f1243074d57cce1478554"
+      "sha256": "59ca2e8b5e9e5cbaf34b37e8466ec215bcf75e361e3d217835f4a42c342db12f"
     },
     {
       "path": "tests/blind10-19yo-friend-challenge-2026-12-20.test.ts",
       "size": 1805,
-      "sha256": "19c788a4957cfd4bf1432974d3df8d1932739e4d12d73a4d506e8089ae5e25b6"
+      "sha256": "f624d42fce74a2405141016fee38c98cf9f790ec6b24f5ab57c93a0a7c45af0e"
     },
     {
       "path": "tests/body-fast-links-tracked-only-2026-12-20.test.ts",
       "size": 9303,
-      "sha256": "c1195362e53c3b42efb3ce90890ceb196d6788cadb3dd75afadb65a7750c44c1"
+      "sha256": "3d36e41296a8f1dd2d5799a0c3cf9c6facc65ffa214e4892411c34b45a3c476e"
     },
     {
       "path": "tests/body-mini-tabs-link-row-2026-12-20.test.ts",
       "size": 6598,
-      "sha256": "12ac7853fe95666b6b28759a0cd13b3100825d9b5352284af0d6363487d4b202"
+      "sha256": "4e0721100e0364f11e769de976121457809dec5d38285cd27273d3463b19cbe4"
     },
     {
       "path": "tests/body-tab-movement-inside-2026-12-19.test.ts",
       "size": 3123,
-      "sha256": "ea319fafc3567077ddfa128215914f1506218292c33a2f6556ed69afed59fbcb"
+      "sha256": "c188772ecd55d583916e6cc5b74ddb761b8ab2392128cd7660983176c416b3e4"
     },
     {
       "path": "tests/body-two-rows-tailored-quick-log-2026-12-20.test.ts",
       "size": 1685,
-      "sha256": "caf18959f79b1a93be6683fa2a123b06ee3ea3896476fe92cf4c155ff754562d"
+      "sha256": "501bb34e9aff42fffcd8622666dbd768ac5a7e1f1bdeb26c4836723d48e7fd89"
     },
     {
       "path": "tests/camera-category-move-2026-12-16.test.ts",
@@ -715,7 +715,7 @@
     {
       "path": "tests/check-log-journey-tabs-2026-12-19.test.ts",
       "size": 1522,
-      "sha256": "198f53eac4736194a40850b7190ef9c6203e7b745fabc4631f27f97928122a89"
+      "sha256": "63460b7cd7878669c600107b0281893ca97686a5788dc814a57b14581fcb87ba"
     },
     {
       "path": "tests/checker-voice-mic-2026-12-18.test.ts",
@@ -725,17 +725,17 @@
     {
       "path": "tests/chevron-direction-standard-2026-12-17.test.ts",
       "size": 7177,
-      "sha256": "d0e80137c7afdc11ff8772ef22eff6ac17362783007fa7b572a3317ffcadb031"
+      "sha256": "be5d49ffb2b8ab069644964967022d492e159f8a4f97a006d85abd2d4ea8619b"
     },
     {
       "path": "tests/chevron-grammar-2026-12-20.test.ts",
       "size": 4631,
-      "sha256": "a56b73ca2cd703a1f05160f94a577852915db13840f9fec6fbef2862e3172ae0"
+      "sha256": "0d1bcc158a74f48a81ecc2f7f76315acc863e9528ee8a9054f56c5b76947c118"
     },
     {
       "path": "tests/claude-readability-adopt-2026-12-21.test.ts",
       "size": 5029,
-      "sha256": "8f7d77fe486e3fb97a12c447fbed52de802babe0494d0eaf8f102f91becc1add"
+      "sha256": "a884eb5d092bde62d7d04f067e9afe36deb5e7d111c51bd3904cfef130731418"
     },
     {
       "path": "tests/clean-home-layout-2026-12-18.test.ts",
@@ -745,7 +745,7 @@
     {
       "path": "tests/close-gaps-need-more-watch-limits-2026-12-19.test.ts",
       "size": 11672,
-      "sha256": "4a8e42bf7b27eacde055d36ac96e6a9d84c769a36b42132bd3754dd4db416b6a"
+      "sha256": "89b4d244f868727844ad49a9743be3a227d0b73700279abbe43ca994962ddcd2"
     },
     {
       "path": "tests/coach-crisis-context-2026-12-16.test.ts",
@@ -760,22 +760,22 @@
     {
       "path": "tests/coach-food-centered-text-2026-12-19.test.ts",
       "size": 1532,
-      "sha256": "dba64ec22d15d32d29e1aa471524954661b115e54da1f4cf083fb1934bfb58e8"
+      "sha256": "e5c916d0daa3f29ef78db47b35c9ab22fa7852b2bc9c641fe5e6ebf034f1a3ca"
     },
     {
       "path": "tests/coach-note-never-gates-first-log-2026-12-18.test.ts",
       "size": 10785,
-      "sha256": "bc6e589bf07b337349b6b4084b5e518712c04b2e6d24c94aa600aced348de57e"
+      "sha256": "11a65cdc8b155f7fca09be8d46905fd73fdcc2edc6abb3aef2a7e247a5a5ff48"
     },
     {
       "path": "tests/coach-targets-symptom-parity-2026-12-19.test.ts",
       "size": 22153,
-      "sha256": "d2191d7d5d5060d865935ceee58c8e95b5e686dd4ca3cf684ae0fa0fc298d4a0"
+      "sha256": "0edfad4e7e704cb111db889787b3ce5c6a637f1b810e68d1c970c10597476938"
     },
     {
       "path": "tests/coach-wrap-up-sparklines-2026-12-18.test.ts",
       "size": 18250,
-      "sha256": "ad8dda1302a1eb01ec6ac1f57a5e164c9fc9b69304ade9ad811e4c7a59835a1b"
+      "sha256": "571e7ddc2f797395c1d670fb2ed2a6d62ba0534f89c0e929faf6118ec263dfdd"
     },
     {
       "path": "tests/consider-item-gaps-2026-12-19.test.ts",
@@ -785,17 +785,17 @@
     {
       "path": "tests/consider-kill-meal-ideas-home-headers-2026-12-19.test.ts",
       "size": 8423,
-      "sha256": "a88f91d86b11d29dbf7f5d13ced54d74bd1d8ab4d18fc03ef522248e9c37039a"
+      "sha256": "1ffcbc55cd5aafb3fe186172b1db19e3b7cb19cb27d5f11aebc2bf5591098199"
     },
     {
       "path": "tests/consistency-efficiency-2026-12-19.test.ts",
       "size": 11433,
-      "sha256": "a244e507150c803b5aadeaf161ee792c49d054f246c6ca97384a1e79faf59dc5"
+      "sha256": "c7d016548bbf823129b4ff631cd8a93ad1754eaa265c95dcbddb7f54c2ba22f8"
     },
     {
       "path": "tests/consistent-back-2026-12-21.test.ts",
       "size": 5818,
-      "sha256": "70e4eef721b2b7e2af07a1cebf74a960d14f723c3a32ca35ddf896ddc1d11ce5"
+      "sha256": "0d7804335869e0fba9faeecd7dac9d162ea1750520c83b9a1199c34c041b4bdd"
     },
     {
       "path": "tests/coordinated-targets-settings-streaks.test.ts",
@@ -805,7 +805,7 @@
     {
       "path": "tests/crisis-scrub-checker-photo-draft-2026-12-18.test.ts",
       "size": 16209,
-      "sha256": "dcb0781706b0ca7e96ec25be4873d869bf738817fbd72047e914224bad62e18b"
+      "sha256": "4112ec31e9ff97ab83d815308e3c34933be652850836758676a817a71fac9248"
     },
     {
       "path": "tests/crisis-scrub-sibling-union-2026-12-18.test.ts",
@@ -820,7 +820,7 @@
     {
       "path": "tests/cuisine-themes-meal-types-2026-12-21.test.ts",
       "size": 12524,
-      "sha256": "00cf8a70130b1f1027a2aff88205b86e74ddc57c7fbf6d67c2ec0846fd740327"
+      "sha256": "4717a0e2d1bb4566510e2936b9db3eba384e628a7ce98ebcada10d52d060dc1f"
     },
     {
       "path": "tests/cuisine.test.ts",
@@ -835,17 +835,17 @@
     {
       "path": "tests/declutter-tabs-collapsed-2026-12-19.test.ts",
       "size": 1568,
-      "sha256": "c7d073bb6e7ae3fb3c134e33bd2ef9bdf2d0e26e1576dc1650caed9d629b171d"
+      "sha256": "913b5c6bd365d43396bd3b19efc2285bfbf3a985bd4dd09c8bcb964d5a9b01b6"
     },
     {
       "path": "tests/desire-priority-home-2026-12-18.test.ts",
       "size": 9380,
-      "sha256": "7baf3899b0af70b51440a8d6b6adc27998d9c1045c24253ac3455a137ac69aae"
+      "sha256": "3b9991d936694163f4b333e596b0c74636fde28838989c01676e62b11d611fbb"
     },
     {
       "path": "tests/display-name-going-steady-2026-12-18.test.ts",
       "size": 6652,
-      "sha256": "eae79a7f362a03620c994ec049577612e7d83d9f371451232a6c9bd8aef593fa"
+      "sha256": "bec9fc094961339c52f17deea8b5e528e356fef2cb19a50ba212817e81e3cda2"
     },
     {
       "path": "tests/doctor-share.test.ts",
@@ -855,17 +855,17 @@
     {
       "path": "tests/eat-drink-clarity-link-rows-2026-12-20.test.ts",
       "size": 1657,
-      "sha256": "1fb8d9e120855a938e0f170cdc226d429ba319a77f130edb67b2a7a811761203"
+      "sha256": "ecd465bb683771e4536bde1c298ca9ed20583a30f39e6dfe925bbc804c9a9728"
     },
     {
       "path": "tests/edit-tracks-back-2026-12-20.test.ts",
       "size": 9303,
-      "sha256": "a89d478c382fed8c9fedd6dbea218599a56d5b7dfaba434eef631adf4b60166b"
+      "sha256": "65a2e77e0c1e8cd067ced0e0bbc418a1baf0b615b597408a8d466538cd7bf104"
     },
     {
       "path": "tests/entry-photos-2026-12-18.test.ts",
       "size": 17522,
-      "sha256": "f003ea02879e1c9aba9487110f52840f8c0698b67aae1e613bf33ee049cc6ce8"
+      "sha256": "a5cfaa5ec28f5a3662f0ef349036015578d0cd179c662e5579da0fa271182b13"
     },
     {
       "path": "tests/expanded-headers-no-bleed-2026-12-16.test.ts",
@@ -880,17 +880,17 @@
     {
       "path": "tests/explanations-larger-text-switches-2026-12-20.test.ts",
       "size": 5077,
-      "sha256": "853198a39054b970e01006defd043537f09ce8f7f3f77a66bc9d79e775f965ea"
+      "sha256": "331f6df8e270140f9c43ba5c43fb67476ed795d6c1904a43c8a7caa2b80460c2"
     },
     {
       "path": "tests/false-crisis-chicken-2026-12-18.test.ts",
       "size": 26544,
-      "sha256": "96ac56874b78de86947f9c5496e6aee82583d0c4cce00f0cf1dbd2255f706dda"
+      "sha256": "776f818c6e6f67cdc4e304674780edf34c414416e830701f2abba5e59f8a2918"
     },
     {
       "path": "tests/false-crisis-glucose-nutrient-2026-12-19.test.ts",
       "size": 23812,
-      "sha256": "e0a9189ebf222c9a34de60d30a604bfe9dd7c8ace257c8bc4e208f136743e08a"
+      "sha256": "b75ef63750daa48db692146bdce4af98138b0e53f1b5a03c3773321c01e1cb69"
     },
     {
       "path": "tests/final-fix-2026-12-17.test.ts",
@@ -900,7 +900,7 @@
     {
       "path": "tests/food-knowledge-v1-2026-12-19.test.ts",
       "size": 13665,
-      "sha256": "634c3d8b61e4a5b7ed17065329c0c28787451a2a8909cdf9358511d053c7e771"
+      "sha256": "d00454376980cd7b294f1989270bf759f47f4af056b4257b3a277d42c65e31b1"
     },
     {
       "path": "tests/food-picks-colors-dairy-sodium.test.ts",
@@ -915,17 +915,17 @@
     {
       "path": "tests/food-picks-slim-chevron-row-2026-12-19.test.ts",
       "size": 2072,
-      "sha256": "f8f3e006cca2ab49498cdf19b0825956ee69d9fcec9c021aaae9375a8730a008"
+      "sha256": "b808dd189ac8460b66a770f41ea4a098886628234b36b7f5129c9e417ee93936"
     },
     {
       "path": "tests/four-row-lanes-2026-12-19.test.ts",
       "size": 14794,
-      "sha256": "cfc665dcc736984182b42db6ad098d6c6dadedebfd2235162990e3029f6b4aee"
+      "sha256": "4eda946d7c3456145a26932709c98fbeedcd070ddac30d9132b79ef301f03aa5"
     },
     {
       "path": "tests/friend-challenge-landing-2026-12-20.test.ts",
       "size": 1519,
-      "sha256": "0c05d2a34f03f28bd192a1a02ff7c92e13796acd317bd71ea03666bbd252dc02"
+      "sha256": "56d7929fc279e5b0e71732341b03754aff927a1a3bc3568ee4e4c34ecac71511"
     },
     {
       "path": "tests/general-specific-food-inquiry-meal-ideas-2026-12-19.test.ts",
@@ -935,17 +935,17 @@
     {
       "path": "tests/greeting-welcome-beside-2026-12-20.test.ts",
       "size": 5337,
-      "sha256": "b9cd25a67f58db51056981008ad85acfca22142a127c2080711c8216cc4f4e24"
+      "sha256": "6f65ea538baa1e1553dc72ea1476b1ed8cbdddc0ee54ae4b077d265d407b89a6"
     },
     {
       "path": "tests/guided-larger-spacing-2026-12-20.test.ts",
       "size": 7647,
-      "sha256": "7848e78356d5977f1ffc9395f7718c6840cf995f2d15d5cd84f8704d458c0933"
+      "sha256": "e0d47562b9e4c98031dab61daf3ffe157e40aa24ace1276c34f1a00b02a084af"
     },
     {
       "path": "tests/guided-lazy-tap-streak-2026-12-20.test.ts",
       "size": 4554,
-      "sha256": "d49e55282b31388de879e4c80aaca041b7c4df8cebb39450778fa81e5da98a4b"
+      "sha256": "862169e60f332a564be91d9a74981be65d85edccb4f7ca5cb91118ae101c6d1d"
     },
     {
       "path": "tests/header-rainbow.test.ts",
@@ -955,22 +955,22 @@
     {
       "path": "tests/health-import-logs-2026-12-19.test.ts",
       "size": 12668,
-      "sha256": "3e0febd9e469457806ce40e3d9a2b42add38f237e9915fac6d530e5927a812f6"
+      "sha256": "eea79fb3d7fcd3f4f0cffa612feff1cc7b339b00d17adcd8ec88ea3fc5f79009"
     },
     {
       "path": "tests/health-import-settings-groups-2026-12-18.test.ts",
       "size": 12901,
-      "sha256": "8ff8df14dad702524e9d572cb39b6d70761a41c256089a74e651a185fbd1ef05"
+      "sha256": "0d4edc3da7b4eff8823392f8690df715547a18aba26fcd5e738b676bb414dab2"
     },
     {
       "path": "tests/home-affordance-big-four-hint-2026-12-19.test.ts",
       "size": 2161,
-      "sha256": "c1e270a24e31a6edfd800ab17a23df1e64639dd57f38b690117d465572e5f509"
+      "sha256": "3253fc0bc12328f9188f85eecb64906fd9dcfcf26d3fb6cefb39b32e96458ac9"
     },
     {
       "path": "tests/home-header-grammar-2026-12-19.test.ts",
       "size": 7298,
-      "sha256": "54b7c698997de36a721a05f910654facdbd81a61657c4e66a100e90bdd44f602"
+      "sha256": "97be18afaf3a02d8dae4310a3b4fb8c755bfdf94b3164b354b1db7b97a091259"
     },
     {
       "path": "tests/host-free-actions.test.ts",
@@ -980,12 +980,12 @@
     {
       "path": "tests/hotdog-common-foods-2026-12-19.test.ts",
       "size": 8117,
-      "sha256": "21e00aa2f52a051c87e1fb96bcf1cc6d8dba39ec5353e66e8883097a4ee4b0af"
+      "sha256": "8181a90e738005218f8a8afe4f64d2674d3d061f1878d390fee20a60cd41ae9b"
     },
     {
       "path": "tests/imported-days-parity-2026-12-19.test.ts",
       "size": 18206,
-      "sha256": "40a6f927baf9c4205030f01b9873bd8d6b84c6da62b39191a52c144ad8299ffa"
+      "sha256": "dfab0d3959b7cd69a58cc16df44445f6182067536fcafe26381c93c059848b32"
     },
     {
       "path": "tests/intake-status-gap-closers-2026-12-16.test.ts",
@@ -995,7 +995,7 @@
     {
       "path": "tests/item-journal-range-2026-12-20.test.ts",
       "size": 5569,
-      "sha256": "3b7298df666e22e2db496e71a4a1543a6247c9c173098108ee14ce161faa46d3"
+      "sha256": "85ba3731f7be65b73aad8f012ef41e81e6d76c4b007f8445089499e4d0350e2f"
     },
     {
       "path": "tests/journey-clarity.test.ts",
@@ -1005,22 +1005,22 @@
     {
       "path": "tests/journey-start-top-2026-12-19.test.ts",
       "size": 5315,
-      "sha256": "6007c2ee5e860ad162ecaa12f9ad91c80e3767f1ce81a69ad4314cad5c30c783"
+      "sha256": "a553e0495a0be9465191d7a38b6ca9fc1b8efa6072a05abd325c96f3d70745fa"
     },
     {
       "path": "tests/jump-right-in-coach-intro-2026-12-19.test.ts",
       "size": 1639,
-      "sha256": "f1f180647958c06aedde6ee81fb3462ccdfc34a919334593cc29275bf10f08e9"
+      "sha256": "f1c156a18484b8f97923cd0886f3444071d1ae6531efe2ac84307da1e508468e"
     },
     {
       "path": "tests/kill-big-four-undo-2026-12-19.test.ts",
       "size": 2289,
-      "sha256": "c106aaefa9cdd89bf639bedf1c8f7a77391a67f5cb459e56662bdd319b9aef98"
+      "sha256": "426a82fb8ccb20896dfd2dc34af09640f439d75137cf9455bd549efd6837f2da"
     },
     {
       "path": "tests/kill-home-my-logs-heading-camera-2026-12-19.test.ts",
       "size": 2382,
-      "sha256": "3a42c0e41c3f1ccdfb4fe206fe70019b6289344da6f8a8630f85639608ce2249"
+      "sha256": "6758ab829682fbedfb6207fae7ead85cc64e31887b582061985d28c061258c14"
     },
     {
       "path": "tests/labs-panels-2026-12-19.test.ts",
@@ -1035,27 +1035,27 @@
     {
       "path": "tests/lapse-return-doctor-packet-proof-2026-12-18.test.ts",
       "size": 19017,
-      "sha256": "ce664f2e5a9babc5602eb8159a0e1a3ab723c5185adc677d449706ad6a43850d"
+      "sha256": "a956746b9fff5814908637d45d5c2272cf5a05dadaf9ee5d2bab798bf1898cb8"
     },
     {
       "path": "tests/lazy-ate-junk-rule-2026-12-21.test.ts",
       "size": 10935,
-      "sha256": "7b06aa85a87c771b1fe5529e529451e9cfad6f9cdf4cbe5c27accc1fbb18d242"
+      "sha256": "bafe22ed52c46482e2375710cbf87656f6f27cc19a729986bea97df88f65523e"
     },
     {
       "path": "tests/lazy-log-thresholds-2026-12-20.test.ts",
       "size": 5353,
-      "sha256": "e78436334a36d6379178f6dc721fbfd4133265bb1a749820d98d7f564ffd3d08"
+      "sha256": "b28aa755f693b70384cf1cfffed58d96893931263ffaf3d9ab8ba1037075f64d"
     },
     {
       "path": "tests/light-log-big-four-2026-12-18.test.ts",
       "size": 9453,
-      "sha256": "70a70aec153b6ab86ed95f116ec1292ebfce71a52eccc0f73b9fb0ca0a7230cf"
+      "sha256": "8569bd76f0d0a06a6e8802fc7edd88ff567ec64d9b025971d554eea351c98f75"
     },
     {
       "path": "tests/live-parity-weekly-collapsed-2026-12-19.test.ts",
       "size": 3094,
-      "sha256": "b6d73e84822f9518ca5f281b75d7a458f275bc99d223c3282c78b41faf1084fb"
+      "sha256": "b696ddbd67d5704f25d4cd23471cb08bd1e63e9e1cd023c611d64cb517c44656"
     },
     {
       "path": "tests/log-it-no-plus-2026-12-21.test.ts",
@@ -1070,7 +1070,7 @@
     {
       "path": "tests/log-now-summary-no-zero-streak-2026-12-21.test.ts",
       "size": 3717,
-      "sha256": "05fde5eae2df2a67408d9318363d8a8d9a8b87355d5c258056bdeb0c3c5197f2"
+      "sha256": "2dd8a2a64823e4c7c3b9a6aaa550b0c2f569ee4d87d55aa21c45c587077fb936"
     },
     {
       "path": "tests/logic.test.ts",
@@ -1080,27 +1080,27 @@
     {
       "path": "tests/logs-module-hides-coach-food-tiles-2026-12-19.test.ts",
       "size": 2124,
-      "sha256": "3eac87e11259337abebba0e33e37058a233ccd8921a982e1e226bb23d0a9925f"
+      "sha256": "b0257dd324d4e824bcaddc727ceec4370ecde5fc8914d039501a58e117bdd623"
     },
     {
       "path": "tests/meal-entry-dish-first-2026-12-21.test.ts",
       "size": 4473,
-      "sha256": "8d94a0dee8d3e56c7861865862f566fa2025b8621496a0435d2d37976ec92660"
+      "sha256": "ad429301bb7fbfa4fb4348255e97c299efc3e304933f7f678c10778a181bb504"
     },
     {
       "path": "tests/meal-ideas-link-row-switch-state-2026-12-21.test.ts",
-      "size": 5872,
-      "sha256": "74c22f9c4651be1064f04fb93c37cbc962d7418e0a37ccd6fe0e5646a84466e6"
+      "size": 5995,
+      "sha256": "c9fac592544ca8722acfbc7243234ba3517e5e3691bef4c3877aacc116992c1e"
     },
     {
       "path": "tests/meal-ideas-own-page-2026-12-21.test.ts",
       "size": 8636,
-      "sha256": "e8ab5b2a051ee50b27f71f565400d8cb1d81075c61fb51024245b80f40c1bf83"
+      "sha256": "e6ae7f6bb206e8dd99f1e77742b234e0e198b6d7f52c9e72736fa375f5e6af02"
     },
     {
       "path": "tests/meal-ideas-placement-2026-12-19.test.ts",
       "size": 2196,
-      "sha256": "0c4ed316054275712a1a95253460b25f6f8e61dc37b9f6441d028cadd0a10a00"
+      "sha256": "5f406b66b23d9f7a737d4fa847e85569f287f7f5f2e948bae48439e4d5a4095d"
     },
     {
       "path": "tests/migrationPaths.ts",
@@ -1110,47 +1110,47 @@
     {
       "path": "tests/mode-panel-musts-one-row-2026-12-20.test.ts",
       "size": 2142,
-      "sha256": "a0b996dad9108a542b1b46efe4d744c02652b5f1788f73a935bdbaca8c82ab5d"
+      "sha256": "4c96e1ae6e83c61259a5db8a157baf204c6fa8a82cc7f0c70934e0dac5248a4b"
     },
     {
       "path": "tests/movement-add-row-restored-2026-12-17.test.ts",
       "size": 2485,
-      "sha256": "cb8c55003f4fb1c6a10fa9accc7b1c90a02a057090e6c2526d4fd0ce16400f50"
+      "sha256": "387afd3cc1bd633ba5b216b5edb46fb4882dd2cf050959cf0a93068485e5f1ff"
     },
     {
       "path": "tests/my-logs-four-modules-2026-12-18.test.ts",
       "size": 1473,
-      "sha256": "5e299cc6423c7fd3270384a7069b4bd15188f4743542e9bc80fdaaafd45843d2"
+      "sha256": "30949241c51acbbd56ba33501967176edeea89b5560fa9b78b0bb1fbd3f09b99"
     },
     {
       "path": "tests/negative-influences-2026-12-19.test.ts",
       "size": 5214,
-      "sha256": "f0e2f71d9f9aafe9fe2dcb9f0c23c1fe495f803218701746cfc53901586e50be"
+      "sha256": "fe13d48a30da4d6465707ade780d951e8fa6cf0956c7556f8c06a821c62cf3dc"
     },
     {
       "path": "tests/neutral-no-number-big-four-2026-12-18.test.ts",
       "size": 4066,
-      "sha256": "4be3a96b203d273198cd4d9a0b21aae60e4a00be4e1c8714522f248e4c712a81"
+      "sha256": "62c8c4c8287eb8099266b942c821f5c4c6dd7d4a0c4c99ddbd0023c68c61f688"
     },
     {
       "path": "tests/nutrient-history-2026-12-19.test.ts",
       "size": 12047,
-      "sha256": "6cb6e48dffc58abb3e91c6f79486083c4dfb0f02eb97fd936f54eacb4edf675b"
+      "sha256": "0bf50bcc5f777da69f71dca389e176ea98ebc4c03c97281bfdaaa8da43bed420"
     },
     {
       "path": "tests/nutrient-mini-charts-2026-12-19.test.ts",
       "size": 6864,
-      "sha256": "2f9bb0809043cc886874bdce00181e0bfa5f43173aa6547c22a30cc00d8ee3f2"
+      "sha256": "5218cf87a9c428d56dcafbe69377edf58cffe8c81e27fd19f7d3e99374b1941a"
     },
     {
       "path": "tests/off-plan-clinical-carb-2026-12-18.test.ts",
       "size": 18299,
-      "sha256": "619b8fcb0994041b95831a42d4b067e7a10f4c4a430bc962707a981f555d4ff9"
+      "sha256": "7d4b5cc654aacf9f38610777315b030056648845810de39998a158b538c0659f"
     },
     {
       "path": "tests/orange-plus-2026-12-20.test.ts",
       "size": 1998,
-      "sha256": "78db5d823d099949bbd824878025acf69fb08298fd0d31fce561298abf66b7cb"
+      "sha256": "f55a7c1ef7079317604f7402314f14c847e6d1b10f0a76817cdb0b294036c2b7"
     },
     {
       "path": "tests/ordinary-phrase-false-trigger-battery-2026-12-16.test.ts",
@@ -1165,42 +1165,42 @@
     {
       "path": "tests/pantry-close-gaps-dish-2026-12-19.test.ts",
       "size": 7397,
-      "sha256": "65bee736567ae505af126aba251f97e349fa296de7ebc1aa2eb197b97ace3d01"
+      "sha256": "7d738309c7616ea582fc2118287abf8846496492033d57fbbfd813f9d6729c7d"
     },
     {
       "path": "tests/pantry-dinner-rescue-2026-12-18.test.ts",
       "size": 12756,
-      "sha256": "0231bc030e931f4980c1d720003ae8c22d1c8489a17305ad6ce8f00e1aa6a822"
+      "sha256": "b406aa817150daf64884c20e30007d3855fbf41eb17dc7bda88c7bb7d529256a"
     },
     {
       "path": "tests/patterns-all-factors-water-burn-down-2026-12-19.test.ts",
       "size": 6421,
-      "sha256": "1ad2a8c621d881795ce336d455bb5881232c688ceb8a496e5ac662567d342fa8"
+      "sha256": "c18c748609cbc16fbb681cc7d01a5b42c372f441010e7bbc05e485e6df203142"
     },
     {
       "path": "tests/period-analysis.test.ts",
       "size": 19102,
-      "sha256": "4914dd4f362f0feade28be80faa0afa2c09d5163f5037265b993cafb64d722ec"
+      "sha256": "dd2e5983b0d3eb9349c0f6822a3b5af2ac341d6ba8d4a5b5121043a9327fd95a"
     },
     {
       "path": "tests/photo-confirm-confidence-2026-12-18.test.ts",
       "size": 17575,
-      "sha256": "63102e2579fe1ceb774b93c994b8054021841969e9cf9c02f9f7843e2f436a21"
+      "sha256": "8b7b1a35ae87c7a57b1b7a79ce3c98180228c89695f178a92f578fdf365c961d"
     },
     {
       "path": "tests/portion-increments-2026-12-19.test.ts",
       "size": 7610,
-      "sha256": "2a385325bf2b84ee657b914b58f8598ef2e14f0335939cbfb89f41f7a3bea2b2"
+      "sha256": "caabfd48ac3c07ad3f6309a0df9207dd02ba9a83da3dd408384a0dca7c875752"
     },
     {
       "path": "tests/qa-blockers-2026-12-21.test.ts",
       "size": 15695,
-      "sha256": "a95bf8677cbd1adfefc9dd700be034034371da8e0a9fd9c89cae61e50db5230a"
+      "sha256": "46081337a02db7a9a74623683250246d1bc78d544ead1ce89c83f71681f75b53"
     },
     {
       "path": "tests/qa-panel-musts-2026-12-20.test.ts",
       "size": 3300,
-      "sha256": "0cd2449e04a42463644521e06e9961f645bb8bc8d6aa2c6c9b78f955edb339ee"
+      "sha256": "7ac45dd677861a3e458df674d2cd49643c4acd90ea6f7cd9bfd82d3edab31e56"
     },
     {
       "path": "tests/quick-meal-camera-2026-12-16.test.ts",
@@ -1213,19 +1213,24 @@
       "sha256": "54741da139b3fce58d17fdb47f2fad587d69254800e83cef9788684e5bf8e579"
     },
     {
+      "path": "tests/settings-contrast-themes-2026-12-21.test.ts",
+      "size": 9755,
+      "sha256": "06ca6b193f14e10f4481defde8355ad94de3671cba5f9090525dc6caa0e6b181"
+    },
+    {
       "path": "tests/settings-info-icon-consistency-2026-12-20.test.ts",
       "size": 10618,
-      "sha256": "17861c99adc92d74b0a3b5309bc6107d768951cdf84d41ab6c5787fb7c7bb4e1"
+      "sha256": "efe50b3c31c8c6ceddf521d56d830dea789db1337ff1185d82f40603cc02ff35"
     },
     {
       "path": "tests/settings-labels.test.ts",
       "size": 18424,
-      "sha256": "7aab2e26152b6d81c5ce857f60f17d9959218964d1c467dd12ff8049be7bfdfd"
+      "sha256": "002efa0277c23392e7991b9f614577ec26d025fa990a920b60a00a2e0c691d93"
     },
     {
       "path": "tests/settings-top-right-audit-2026-12-18.test.ts",
       "size": 10740,
-      "sha256": "1f995ee42ef3e588769641e7269584992d1f0a23b5ea300f65931146382408cf"
+      "sha256": "014af88ad12efc1525a7afc98c43313ade1a2b4f14feaead4696f34311261084"
     },
     {
       "path": "tests/setup-front-door-own-only.test.ts",
@@ -1245,22 +1250,22 @@
     {
       "path": "tests/shareable-features-baseline-2026-12-19.test.ts",
       "size": 10424,
-      "sha256": "a97cafc39d53aa29f2f0de3daac0745dccbc2683afd17e1c7ce894d6345f38ee"
+      "sha256": "6b63ed418fda6ec0cdccb04367971d97e8635f1add49e33955239436d19ec323"
     },
     {
       "path": "tests/should-cancel-button-2026-12-19.test.ts",
       "size": 7408,
-      "sha256": "3647bd9754234d93c0c853022c198d71a623d53eb4a915aef2e9b4c5eceaf5f5"
+      "sha256": "c8c9f23b4d68eca0fc9b57f1c5e725ac49050153c1df7742b7fadfe853ebed39"
     },
     {
       "path": "tests/should-front-door-log-it-my-logs-2026-12-20.test.ts",
       "size": 1546,
-      "sha256": "9312569b5600eccebfbd0464e3a1a873ffc31c30992e64872f2838e07078243d"
+      "sha256": "fd00d001fe5650e30d57ce9bf6e3ae1be42d822f9061aa7de40a792b3ed45a17"
     },
     {
       "path": "tests/should-i-have-this-prominent-2026-12-18.test.ts",
       "size": 10672,
-      "sha256": "69587196e17ad0128d43f308047032ca1188ead5bd5a17f686b5653440550b48"
+      "sha256": "0e274cbcbd5dad0b1f17619dc284d6ffad2701c329bc45686e7367821c782a34"
     },
     {
       "path": "tests/sleep-why-2026-12-17.test.ts",
@@ -1275,17 +1280,17 @@
     {
       "path": "tests/spacing-hierarchy-2026-12-19.test.ts",
       "size": 3541,
-      "sha256": "fe9405befd7f94e73ed3dfec9087ef05930302e571d09a1291c206afb04a804c"
+      "sha256": "07df7eedb9a5473f9b104b6309c3e96d1792333413c02bfcb67663674820a3c0"
     },
     {
       "path": "tests/sticky-stack-overlap-2026-12-19.test.ts",
       "size": 7046,
-      "sha256": "75937edb2d56c36253ef59b2ad5d03d6beaaf78d846cbd0c4695f5d0620d1f72"
+      "sha256": "caf1fa5eacee02df3d0d7f63332b9937a1f5c9f7c171b4b886085eee5005ee07"
     },
     {
       "path": "tests/streak-card-today-colors-2026-12-17.test.ts",
       "size": 6824,
-      "sha256": "997bfda74be88f3550e7dd6584bb41976fd43b2c5dce9e9ae3e5bd895117fe6e"
+      "sha256": "f4e8d1a694527a9d968a872139096bd384e2c313888cb53dbac6a4e9cf50fd90"
     },
     {
       "path": "tests/streak-defaults-2-core-2-shifted.test.ts",
@@ -1300,22 +1305,22 @@
     {
       "path": "tests/summary-default-my-logs-2026-12-20.test.ts",
       "size": 1475,
-      "sha256": "7ba70f525dc99664616b5d990e8997f9da991555820d43cb789dd9b56c598d59"
+      "sha256": "74134b778f683223455b66d0e126f39f4282a66833f5bc256cee34d04255e1fd"
     },
     {
       "path": "tests/symptoms-2026-12-19.test.ts",
       "size": 19747,
-      "sha256": "b1257dd682ab5cc2e8f2f5296d3e788b384ff26ca2b8e8013efe0edea10814b7"
+      "sha256": "83094dd9e7593db515dbf9ad9a139371443a7eec75ae5ba1ea106a61fccf5787"
     },
     {
       "path": "tests/tandem-date-overflow-2026-12-21.test.ts",
       "size": 5192,
-      "sha256": "511655a89201d71fd974a47152bb5adc91583c6cb6f9e5d8e18f6864f876cda1"
+      "sha256": "229da73785ca7743ac5a38295c430339e5bf098aa2501ff03541633b48949dfe"
     },
     {
       "path": "tests/tandem-group-2026-12-20.test.ts",
       "size": 8960,
-      "sha256": "a63e9a498ce79ead6ae2c053dbe6a6e7d1c840ca1ce44ab416782c219e8baa10"
+      "sha256": "d83dc967198dd32af9e848dc44ac09bd46deca3662ff19bb2fda682b50fbce6e"
     },
     {
       "path": "tests/themes-kitchen-dropdowns-2026-12-21.test.ts",
@@ -1330,67 +1335,67 @@
     {
       "path": "tests/tight-targets-source-2026-12-19.test.ts",
       "size": 6022,
-      "sha256": "14d7a4929cba1ffdc2dd4122e305709f9c66192957b7375c48314a39b566db1b"
+      "sha256": "3c99957c65c171eb8a78948408b9435c6ac5ef8b694d0782b31859185eb1c19e"
     },
     {
       "path": "tests/timeline-2026-12-19.test.ts",
       "size": 17079,
-      "sha256": "317f29bacdc0e129aa903bd3219cfe62060c46a58370729ff7fbdefdee400b89"
+      "sha256": "eb859763856f937ab5d7f698b50e6da292bb3f424771a287cd5581195ba25c04"
     },
     {
       "path": "tests/timeline-pattern-water-burndown-2026-12-19.test.ts",
       "size": 10166,
-      "sha256": "c7c681a391706fb58640b4dc082be43e32d8a4ff8828ab882382cfdcce245f08"
+      "sha256": "6028ca6063fb90433923d907f6382253e8e94417bc3f366f7261a043d6a3505c"
     },
     {
       "path": "tests/trust-info-cut-tokens-2026-12-20.test.ts",
       "size": 4441,
-      "sha256": "fc5d85aa5794fe67c705ebbed7045a1ae7a76c5b7265ea139cff4edd80db1b93"
+      "sha256": "69290f1ba1ac019e68bf5fe3fa59b3d0613ce09503ee9d9a297a9a11b4f08db9"
     },
     {
       "path": "tests/trust-line-specific-2026-12-20.test.ts",
       "size": 1708,
-      "sha256": "282013888891f93f74a0288abcf33f1b05f36fc1ebd8dabf9fea621d9f1844e0"
+      "sha256": "8c960133d048acbe4855adb420408cce4d424a28c2e0c318b39208a99bc38aea"
     },
     {
       "path": "tests/tutor-boxes-proof-tab-2026-12-20.test.ts",
       "size": 3844,
-      "sha256": "83ba5e936e370fae831c54b31e594149232378a112adfae5842f6e017daa5de9"
+      "sha256": "6ced8467b079f1c6634478c4bf7159b5a9c06fe0fb7151314d6905ec36e57a77"
     },
     {
       "path": "tests/tutor-door-notes-2026-12-20.test.ts",
       "size": 1482,
-      "sha256": "a19f531620fe38983085e636da7364ab468788096b918e43d9f9f02f4e0819ff"
+      "sha256": "56f2fa82bad3e0d79616fc6d9a3a21a977c5af24b1e0c63626c6b4293be4956e"
     },
     {
       "path": "tests/ui-panel-blind2-musts-2026-12-19.test.ts",
       "size": 1751,
-      "sha256": "fb1a620aec24ff792f9a4ad4df3998b6e225518dc384fc98033b6181f6f041f4"
+      "sha256": "4ae5bd8c92de9b97047d46f91755b80d87f567c9cea49cf936b267e00b3c6e60"
     },
     {
       "path": "tests/ui-panel-musts-cheap-shoulds-2026-12-19.test.ts",
       "size": 10008,
-      "sha256": "ec62bc0e2147741576e449753b6fa975912ecb038ec2c5139866b0210a5246c3"
+      "sha256": "0dfc8e2377345be0ae78169cf85f9742aef01b22de48308f551964ed5b62cf05"
     },
     {
       "path": "tests/ui-panel-round3-musts-2026-12-20.test.ts",
       "size": 4983,
-      "sha256": "61b551860a45110fa1e2dcf19d5646415757be6da006d0dddf9ff001d718c675"
+      "sha256": "fb3f59d93d71187e2bb39b0a9a0b502be7f1e28dfe70f59a82374b0e9425b969"
     },
     {
       "path": "tests/ui-panel-should-fix-nits-2026-12-19.test.ts",
       "size": 4815,
-      "sha256": "97af60b835e2306a456965a3aabcc50a079c42bd5a357debfa90bc0c1147cb41"
+      "sha256": "de0292b65d04bd4a78f992163ca6c28ae3c3b61510d98a90b186c1407de2ec5a"
     },
     {
       "path": "tests/undo-message-auto-dismiss-2026-12-20.test.ts",
       "size": 3208,
-      "sha256": "d9e8a21cfa91207023af2b948d81428c7de4381b9213b1595217cdf845c51d68"
+      "sha256": "c096bbdf2d6bdafcb69a45889a960a58a1e20ca040e0bd166fec3a8064414909"
     },
     {
       "path": "tests/update-check-force-feedback-2026-12-21.test.ts",
       "size": 4853,
-      "sha256": "631086b1e2e70dae2f6f83bf56014e3d7aa9bf4b45af406e8fcfeb76c3cc750e"
+      "sha256": "fcb05535b5755221e71c4995df1d8cbf3996ffc9c5ab6c7802dc2381a69261eb"
     },
     {
       "path": "tests/update-check.test.ts",
@@ -1400,22 +1405,22 @@
     {
       "path": "tests/update-prompt-wording.test.ts",
       "size": 4550,
-      "sha256": "446b5c84aa065d27719f679b206af0f99793ad913d0a134eac40000526b31a47"
+      "sha256": "433982ad69f71a92867e610dcea77e8af5d3bd9f1c177e591c790bc0efc66540"
     },
     {
       "path": "tests/update-retry-make-it-yours-2026-12-17.test.ts",
       "size": 5282,
-      "sha256": "7df78e24dfdef38aff3151c8eb8fb754f89fe462d30ed41f4c5bf19332b4a638"
+      "sha256": "815546c6492ed89c95f0ddf024575a46929403c19ab55ca08722dddc4ca3d88d"
     },
     {
-      "path": "tests/version-2026-12-20-5.test.ts",
-      "size": 3653,
-      "sha256": "546084a1d8b9b7ab4c038727421f52c2c48edebc25668886a6667de27e18bd71"
+      "path": "tests/version-2026-12-20-6.test.ts",
+      "size": 3742,
+      "sha256": "f547e9e139a33bcbd1bbf901b8ed2d4cee9036deb2bb05e0ab38c89e8422b840"
     },
     {
       "path": "tests/view-density-senior-beginner-2026-12-20.test.ts",
       "size": 4484,
-      "sha256": "6b4ecb683563274eaf0be55410d399c06c7628a83a8823055cc09f2ea657bbb6"
+      "sha256": "014f63e9df3f788a75393a36f8abe3d715f319dd23da65c465e0f02f6e0fb8aa"
     },
     {
       "path": "tests/water-daily-intake-summary-2026-12-18.test.ts",
@@ -1425,22 +1430,22 @@
     {
       "path": "tests/water-history-removed-2026-12-19.test.ts",
       "size": 2272,
-      "sha256": "74be8034dde4580a02bb8bbbee76faa61f7547be8cf9f3b67fbf7d10e44836d4"
+      "sha256": "0a70ed2e6f559fdc0ce91233a521f2e8080390676cdc0be044dadd593ac280a6"
     },
     {
       "path": "tests/weight-box-tidy-body-empty-boxes-2026-12-20.test.ts",
       "size": 4330,
-      "sha256": "ed59c8eea15c74e18f6a39f04fc80eef1e88e74271680c03b89730b0e616deef"
+      "sha256": "9258dff1652498980e6fb7d523c94241f02e1e7d88803f831e01e14bacdb9f89"
     },
     {
       "path": "tests/weight-form-tidy-2026-12-20.test.ts",
       "size": 1620,
-      "sha256": "a6c4bed7a3cbf5794982311b8f1a3ead9d1d41b9394b6c952ce4c37834f31b06"
+      "sha256": "ddab10760fed78a3284d3d6670b866f8ec499396a1b50c22ad3efc16c4e361eb"
     },
     {
       "path": "tests/what-i-track-2026-12-20.test.ts",
       "size": 7691,
-      "sha256": "5c711e567d64cbabf3c3a176f5c6e117df15753e700d62a69925743d32a58253"
+      "sha256": "f03319178b5bf505e2c2c635fe339f557414db5270abf321de4dd5c0b8af0573"
     },
     {
       "path": "tests/your-month-sentence-accuracy-2026-12-20.test.ts",
@@ -1453,7 +1458,7 @@
       "sha256": "0a2bca3b72a926a5f5fecbba2db798d107c6271704a616d118e64dbea0330e8b"
     }
   ],
-  "package_sha256": "d869d1ff3dc032af5a6af0e86a9f99316e96250b03bd79ae842ce8b15ffa1a95",
+  "package_sha256": "71a63b00c58e862dd8861b41cdc93378d089651e1ccd34566ae0fb88c759e07e",
   "package_sha256_note": "Sidecar manifest carries zip hash; in-zip copy null by design.",
   "signature": {
     "algorithm": "ssh-ed25519-sshsig",
