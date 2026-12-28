@@ -48,8 +48,8 @@ Going Steady Health is for adults 19+. Enter your real age.
   a few minutes, you can leave and come back." No slug, folder, or
   error narration unless install actually fails.
 
-Current release: 2026.12.27.1 (`goingsteady-health-2026.12.27.1.zip`).
-SHA-256: `0288b9489095f2a0083cbdb638471ab8fb230731c6ba2122828a79cc3ab2985c`
+Current release: 2026.12.27.2 (`goingsteady-health-2026.12.27.2.zip`).
+SHA-256: `c0e3a0039e4d5e539edd634990349d2213011d9529a70c5781dc760061a53638`
 
 
 
