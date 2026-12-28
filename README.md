@@ -1,8 +1,8 @@
 # Going Steady Health
 
 A no-cost health app: log less, decide better. No ads, no trial, no
-paywall. My Logs, Log it, Assistant, Should I have this?, Tandem, and
-App Settings in one place. General education and personal tracking
+paywall. Should I have this?, My Budget, Add now, My Trail, Ask,
+Meal ideas, and My Team in one place. General education and personal tracking
 only — not medical advice.
 
 If you share logs with your doctor, you choose what to share. You see
@@ -48,8 +48,8 @@ Going Steady Health is for adults 19+. Enter your real age.
   a few minutes, you can leave and come back." No slug, folder, or
   error narration unless install actually fails.
 
-Current release: 2026.12.20.11 (`goingsteady-health-2026.12.20.11.zip`).
-SHA-256: `4760a83fdc6ea77f114f1918e1dfb288b7f7cbc445886380599039c576c2c2e5`
+Current release: 2026.12.27 (`goingsteady-health-2026.12.27.zip`).
+SHA-256: `9e27eaf55f3acb86a00558344e53961bfa928cdc8ec3cd20a9f3bc1bc82cdaf5`
 
 
 
