@@ -5,12 +5,12 @@
     "name": "Going Steady",
     "contact": "https://www.youtube.com/@GoingSteadyApps"
   },
-  "version": "2026.12.27.5",
-  "build_timestamp": "2026-12-29T05:58:53Z",
-  "released_at": "2026-12-29T05:58:53Z",
-  "changelog": "See CHANGELOG.md \u2014 Going Steady Health 2026.12.27.5.",
-  "asset_name": "goingsteady-health-2026.12.27.5.zip",
-  "expires_at": "2028-01-03T05:58:53Z",
+  "version": "2026.12.31",
+  "build_timestamp": "2026-12-31T22:32:07Z",
+  "released_at": "2026-12-31T22:32:07Z",
+  "changelog": "See CHANGELOG.md \u2014 Going Steady Health 2026.12.31.",
+  "asset_name": "goingsteady-health-2026.12.31.zip",
+  "expires_at": "2028-01-05T22:32:07Z",
   "files": [
     {
       "path": "AGENTS.md",
@@ -19,8 +19,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size": 14496,
-      "sha256": "2617933018bd2c3dd590ce7fdb43d2d05e2c914ef1612ae39f359d2e81f94f1d"
+      "size": 16962,
+      "sha256": "59c864b470abeb79f4577b5883310e36236351a6c947a7fb4a69a4541d686a05"
     },
     {
       "path": "DESIGN-RATIONALE.md",
@@ -34,13 +34,13 @@
     },
     {
       "path": "PACKAGE-NOTES.md",
-      "size": 1465,
-      "sha256": "993d4cd83bfbdeef88d0e5493591959e314000bfdfd0b09af34799d3137c93ce"
+      "size": 1248,
+      "sha256": "a98f8ddf2a1147faaca1f3b5855aa12cbb3b3b888ac51a7dc99be5cd1d8f225d"
     },
     {
       "path": "baseline/0001_baseline.sql",
-      "size": 19137,
-      "sha256": "c2672e52ce035340f5a1cfe96367abac12c7a9577c363442a81cc58e8a88fcf1"
+      "size": 20285,
+      "sha256": "2f9c8976ec387ccc000f2bed7e19d65f98498faf64cb8538248043f4ed498ab4"
     },
     {
       "path": "baseline/0002_scanned_foods_allergens_fiber.sql",
@@ -113,14 +113,19 @@
       "sha256": "20a039c966c45978bb496686f92d29ba5dbb43ff249ea2b82c45728d456e2485"
     },
     {
+      "path": "baseline/0016_together_invite_accept_2026_12_31.sql",
+      "size": 1367,
+      "sha256": "945b758af3fdb53c63d1ca8468d8171d26af0b4d37519f5dc0e39fee1258e525"
+    },
+    {
       "path": "baseline/meta/_journal.json",
-      "size": 2249,
-      "sha256": "8e5012a0123fb95e985e66ba98c811c34c85fd2a9a27202fefd0a609cc262ae5"
+      "size": 2411,
+      "sha256": "32759ada08f422c53d18d331d54ff3a214a4e6e639de81a838ec68351f395045"
     },
     {
       "path": "bun.lock",
       "size": 23389,
-      "sha256": "16405929ae0a8ce7369f997d1f2c128ff17ee1707436bacf509068695d555980"
+      "sha256": "b18808a79fec09a259dc78964aad5518719b3233f64cef593fc72677cb917c74"
     },
     {
       "path": "bunfig.toml",
@@ -144,8 +149,8 @@
     },
     {
       "path": "client/src/App.tsx",
-      "size": 1486269,
-      "sha256": "9cec71bea28dec08b184c44d17f6caf6819454ca96c760d8f7582f6a2df2fe7f"
+      "size": 1516116,
+      "sha256": "bacd5ac75973016b2353fcea72ecbe9edc5950f90076222a44bcffe774bc1fd0"
     },
     {
       "path": "client/src/BackButton.tsx",
@@ -154,8 +159,8 @@
     },
     {
       "path": "client/src/Care.tsx",
-      "size": 63526,
-      "sha256": "39243b50657b9f384a4298c1d32487169812b9c3a261cd80edbec99290496397"
+      "size": 63478,
+      "sha256": "04cc64a02065395c75d1a07588d04842d20176b45d747d4ed6268876566e3e40"
     },
     {
       "path": "client/src/DoctorShare.tsx",
@@ -199,8 +204,8 @@
     },
     {
       "path": "client/src/RangeGate.tsx",
-      "size": 6576,
-      "sha256": "88dae995a87371587d9d0d01a06356935a0b658065ffebfd5a9e25bf602840a2"
+      "size": 9621,
+      "sha256": "45708470b30544da4728eb4ebc9b565c7ecfeac91c4e08e259209bc7dc41e527"
     },
     {
       "path": "client/src/ShareSheet.tsx",
@@ -208,9 +213,14 @@
       "sha256": "fcc4ad095842a4519cb91d2758a70d43ee2e831daaf23142e287baabfd1f87e7"
     },
     {
+      "path": "client/src/StickyHeader.tsx",
+      "size": 3190,
+      "sha256": "6bc2135bc885f7b1b46e64565bcbc7e4a154b6c653935a1cdf3b157666593f0f"
+    },
+    {
       "path": "client/src/Tandem.tsx",
-      "size": 39541,
-      "sha256": "0ae289ad48209e4c417e618cc29c6f238f02c2d90290b3b99e60da19cef45f9f"
+      "size": 59394,
+      "sha256": "e23e6676140a32488a6b74715ef6b4832f7a5fc3abfbc0fdc79e0ecd0f6e6dcd"
     },
     {
       "path": "client/src/Timeline.tsx",
@@ -259,13 +269,13 @@
     },
     {
       "path": "client/src/coachIntro.ts",
-      "size": 8005,
-      "sha256": "ef390975bbb3818e08d42a44031e9c67489cc05255c0d288e46a20a85f3d20d2"
+      "size": 8416,
+      "sha256": "9436a62ddee4ed543022f460c63b04282a3487f07951618915ffc9b736ba7c03"
     },
     {
       "path": "client/src/dateAge.ts",
-      "size": 1970,
-      "sha256": "0c98e2264ffee8ae3d475d4004340594fd98091c31a06c8e18263445909bf842"
+      "size": 3385,
+      "sha256": "84a071457b8cfa5c2177e6715e1da0b9a361cbb6d4b0e3e5f7402c03366a8783"
     },
     {
       "path": "client/src/editTracksReturn.ts",
@@ -314,8 +324,8 @@
     },
     {
       "path": "client/src/mealDoor.ts",
-      "size": 5039,
-      "sha256": "88a38c271070624b39e6c242e3999903b3e3923037be6022cfee5c1cbfb07d6b"
+      "size": 7683,
+      "sha256": "8fbcb2b97f6d726b170a5a4cb277c9896692043f364a5eb2ce21144592d3b6ca"
     },
     {
       "path": "client/src/myTeamDoor.ts",
@@ -340,7 +350,7 @@
     {
       "path": "client/src/senior.tsx",
       "size": 4650,
-      "sha256": "010372785d87a2524f17f541ee3cbf6c96a4451ad3fafee21ec44549075f0c01"
+      "sha256": "c51ae6e0c477d32e73e05ca1a4070e2c440a0c5ab8d54444b954a59d161b06b8"
     },
     {
       "path": "client/src/sentenceCase.ts",
@@ -349,13 +359,13 @@
     },
     {
       "path": "client/src/settingsGroups.ts",
-      "size": 6323,
-      "sha256": "df9927c0914ba3f616de93e7cb8f8138b7a9b63e53bcd033837eb3e36783bc16"
+      "size": 6314,
+      "sha256": "b2db30922fea00f9566dcc43fa7340a305168ee145767cb2ec2c598ab166695b"
     },
     {
       "path": "client/src/theme.css",
-      "size": 30664,
-      "sha256": "0f60c0ecf9129a323f2947cc2890cee87cc1faee77171a473e69c1762af9e6cc"
+      "size": 32092,
+      "sha256": "acf11f69417b3fbd3a82c4fd7c732376ac8aa479cacc8f6b1ac036a880c41b65"
     },
     {
       "path": "client/src/togetherState.ts",
@@ -369,8 +379,8 @@
     },
     {
       "path": "drizzle/0001_baseline.sql",
-      "size": 19137,
-      "sha256": "c2672e52ce035340f5a1cfe96367abac12c7a9577c363442a81cc58e8a88fcf1"
+      "size": 20285,
+      "sha256": "2f9c8976ec387ccc000f2bed7e19d65f98498faf64cb8538248043f4ed498ab4"
     },
     {
       "path": "drizzle/0002_scanned_foods_allergens_fiber.sql",
@@ -443,9 +453,14 @@
       "sha256": "20a039c966c45978bb496686f92d29ba5dbb43ff249ea2b82c45728d456e2485"
     },
     {
+      "path": "drizzle/0016_together_invite_accept_2026_12_31.sql",
+      "size": 1367,
+      "sha256": "945b758af3fdb53c63d1ca8468d8171d26af0b4d37519f5dc0e39fee1258e525"
+    },
+    {
       "path": "drizzle/meta/_journal.json",
-      "size": 2249,
-      "sha256": "8e5012a0123fb95e985e66ba98c811c34c85fd2a9a27202fefd0a609cc262ae5"
+      "size": 2411,
+      "sha256": "32759ada08f422c53d18d331d54ff3a214a4e6e639de81a838ec68351f395045"
     },
     {
       "path": "package.json",
@@ -454,13 +469,13 @@
     },
     {
       "path": "scripts/generate-baseline.ts",
-      "size": 45079,
-      "sha256": "50ea5d3a6cc87a6522f1d9214ea3531851faacbe1b34deb6cafd519ca70e9c3e"
+      "size": 47169,
+      "sha256": "03573934d189069198d08fb297985287607ce8ae594069c6eba044276e1bfa36"
     },
     {
       "path": "server/src/actions.ts",
-      "size": 1359920,
-      "sha256": "e0e9c2587c7f51c2a9705e4e79b92269b94c2744a7f390631595379ecaf51b9a"
+      "size": 1384176,
+      "sha256": "ad672cbcd4fa0e31473be7f74cd2e1b63a666e255a58d151f15337c5d76859ad"
     },
     {
       "path": "server/src/analyzeBasis.ts",
@@ -485,7 +500,7 @@
     {
       "path": "server/src/coachWrapUpStorage.ts",
       "size": 13525,
-      "sha256": "9e5f53c05609d77e47758310d17dadf2d76399889586716b2d3acb08445e7ce8"
+      "sha256": "0b52622251513939b3fa8b179830c0f9d0b14038105251731acb2c8dda01f329"
     },
     {
       "path": "server/src/copyIdentity.ts",
@@ -504,8 +519,8 @@
     },
     {
       "path": "server/src/doctorShare.ts",
-      "size": 103162,
-      "sha256": "3f968d984b2f8198e5aff70c192e33d155843701f3b0193951ec1e41cc9b27a4"
+      "size": 103778,
+      "sha256": "6e1dce37b993957f9a24226b33cc6502fb86e2cc9bde9f60b1970a3b5031caff"
     },
     {
       "path": "server/src/draftRetention.ts",
@@ -514,8 +529,8 @@
     },
     {
       "path": "server/src/foodPanelDishes.ts",
-      "size": 121251,
-      "sha256": "c4a19716c357c9ffdac524c486093c2b9695b3434e3ddbd6ac62109c74fcedbd"
+      "size": 122766,
+      "sha256": "27a5c035a58a1f7d1e5a01267b34594d02e8c224891e0cf81b24005b245aabe2"
     },
     {
       "path": "server/src/fourArea.ts",
@@ -524,8 +539,8 @@
     },
     {
       "path": "server/src/generalNutrition.ts",
-      "size": 16253,
-      "sha256": "1009da34373f61a6d92fcc0a75772cf46ae3f5f761b12e82fa1f9cab864b9f37"
+      "size": 16337,
+      "sha256": "4974e1d6e9dc8945044e6eb1135082055ee290598fb99a88e8c98531e47c7d64"
     },
     {
       "path": "server/src/globals.d.ts",
@@ -534,8 +549,8 @@
     },
     {
       "path": "server/src/goalImpact.ts",
-      "size": 43137,
-      "sha256": "47e9b66d8d46e6a29d6e7523bd4207843751b93b508728a45aa87910ca58c04d"
+      "size": 49182,
+      "sha256": "5923b735c8819461cf97f160175e16a890b159d1ca755821079746cf6bd6986c"
     },
     {
       "path": "server/src/healthImport.ts",
@@ -554,8 +569,8 @@
     },
     {
       "path": "server/src/logic.ts",
-      "size": 760767,
-      "sha256": "553b1c29d77599ce814b363cf24b541645e1e48868b35531ef05c83dcd34de6e"
+      "size": 796779,
+      "sha256": "3d981d7593e70a94c7ae2f8bc7334838880341c18d27ae2e07255da13862bd9b"
     },
     {
       "path": "server/src/mealRetention.ts",
@@ -594,13 +609,13 @@
     },
     {
       "path": "server/src/reviewFixes.ts",
-      "size": 495132,
-      "sha256": "8f7c4da7056c2b4444e10314a1be5aad379594c9fd86cc972eac32636ca4bd24"
+      "size": 510701,
+      "sha256": "f985dcd0a6f5bb164c6758e6eefd621c5300c762a707b42fcc79a9d3cb75898b"
     },
     {
       "path": "server/src/schema.ts",
-      "size": 53966,
-      "sha256": "8dc19b2e998a42b245686c6e27cc372f2b2867ecb905d5f2b17747304871b854"
+      "size": 56057,
+      "sha256": "bb33ea784f835bf388a9228d0ee0ba0a13f30274339a527baec289639a9c233d"
     },
     {
       "path": "server/src/shouldExpiry.ts",
@@ -618,6 +633,11 @@
       "sha256": "9a0fda0397fb87c092b524f901a6a3e9a3b1956b6709283044ec202dd7d8ee99"
     },
     {
+      "path": "server/src/togetherInvite.ts",
+      "size": 5368,
+      "sha256": "7f7432aab1047aacb254c500b6dc5242522a5c3fd5133743fa79905cbe58bb5f"
+    },
+    {
       "path": "server/src/updateCheck.ts",
       "size": 43828,
       "sha256": "65db80531f6d58f8d210449f1c6ad120cd07668b268ca97e86d3e2a1e6c74698"
@@ -630,7 +650,7 @@
     {
       "path": "space-config.json",
       "size": 41,
-      "sha256": "ea182f9f73f4461c338492ab995cd4d3509dbb3bf6902cbe2e6f6210c51201be"
+      "sha256": "ae4188797ed3d7b5fb9886007f52e8a06a5c2abdd0d344728484cf0bd07c3cd8"
     },
     {
       "path": "space.json",
@@ -641,6 +661,16 @@
       "path": "tests/add-eat-cancel-treat-2026-12-27.test.ts",
       "size": 3710,
       "sha256": "2079b9171dd33fcc7d926ecaf6c2f4be59cc7bf6436b305010fbd375874cdebc"
+    },
+    {
+      "path": "tests/add-now-supplements-door-2026-12-28.test.ts",
+      "size": 2778,
+      "sha256": "1f65c32e84aae047f140b6cc48186bcd977c414ec649e1ab13a2dae92ca1eccc"
+    },
+    {
+      "path": "tests/allergy-screening-load-2026-12-30.test.ts",
+      "size": 12519,
+      "sha256": "3d6fa940eeea4c20cdc8fe8158d1105cc431e16758d505e48d57ef3667bc9a0e"
     },
     {
       "path": "tests/analyze-completeness-2026-12-22.test.ts",
@@ -658,6 +688,11 @@
       "sha256": "89225ac463a3504720db0cb0de6ca8e6896d2d10f4678fe460e53ffeab47e715"
     },
     {
+      "path": "tests/ask-food-choice-statements-2026-12-30.test.ts",
+      "size": 10074,
+      "sha256": "8dfd7b644a90c6aa6d479d751e020a9346ac3b6cd07191782984b80a2ba763ce"
+    },
+    {
       "path": "tests/assistant-ask-general-nutrition-2026-12-22.test.ts",
       "size": 13932,
       "sha256": "d544538c61d7f3771bb5a0c07cdc1c5f2636d351e0092e15ad3391e3981b2026"
@@ -669,8 +704,8 @@
     },
     {
       "path": "tests/baseline.test.ts",
-      "size": 6937,
-      "sha256": "7c0ba95b3d4c85f5edcf4f7b15b68d307d9b80923db506a95a0f7911d263d9e3"
+      "size": 7069,
+      "sha256": "9237418e46453df21a422597ac9c047376c71c2b90f4b9e5febe2f501d3325dd"
     },
     {
       "path": "tests/bottom-bar-plus-height-2026-12-26.test.ts",
@@ -678,9 +713,19 @@
       "sha256": "75c5980258185ac0c9ce31bbac9bd79e65979fd08b88e51c5e5e924ac9c7dc37"
     },
     {
+      "path": "tests/bottom-nav-before-setup-2026-12-29.test.ts",
+      "size": 3036,
+      "sha256": "54174674d18b0f54ab7d5be5489363b7159e258133efc4c609111832c790b41e"
+    },
+    {
       "path": "tests/budget-add-rename-2026-12-26.test.ts",
       "size": 10248,
       "sha256": "f632ce7a813901aec58b90ba96dce9c08714e843e866512fdff6acd470a44037"
+    },
+    {
+      "path": "tests/budget-bar-consistency-2026-12-28.test.ts",
+      "size": 4804,
+      "sha256": "48c3919b0b40e9c3f003017141cf747a238c2c94dcff4bce24b77f72be07ff6b"
     },
     {
       "path": "tests/budget-concept-parity-2026-12-27.test.ts",
@@ -689,8 +734,8 @@
     },
     {
       "path": "tests/budget-eat-readonly-2026-12-27.test.ts",
-      "size": 2802,
-      "sha256": "dc0361e2bfebf6e8c20be1b4d955fa9c6e2ce609652e8d91ca87a73f35d99428"
+      "size": 3006,
+      "sha256": "f096fae98120ef5b374c70df02d04dc037e124fc4ea824dd3e7d69dd844be730"
     },
     {
       "path": "tests/budget-move-rebuild-2026-12-27.test.ts",
@@ -699,8 +744,8 @@
     },
     {
       "path": "tests/budget-tabs-seeing-2026-12-27.test.ts",
-      "size": 2432,
-      "sha256": "30cbccc92ef21457fbfe17e8bbc95578ba0a5833e46dedbe281af288ae1b6440"
+      "size": 2599,
+      "sha256": "63c5bd498c682e8a491f25f48a74a253067403dcc31c7d3a9cf1af26106483ab"
     },
     {
       "path": "tests/button-system-2026-12-23.test.ts",
@@ -714,18 +759,18 @@
     },
     {
       "path": "tests/cab-dec27-live-candidate-2026-12-27.test.ts",
-      "size": 5553,
-      "sha256": "21794b7e78e18203f93529d667c4a3b7686cccb187e94c748acaf3f7b60db188"
+      "size": 5328,
+      "sha256": "4886d2fce679f14518cb114aecd5ffef788448003b2d07b4cd82108dbcab1920"
     },
     {
       "path": "tests/cab-larger-size-only-tandem-entry-points-2026-12-22.test.ts",
-      "size": 12600,
-      "sha256": "075b26b56e3d315fe3ebc197b7603413f3a83aecf2150b8b5ea613cc8bd0f972"
+      "size": 12393,
+      "sha256": "1797a968951789ab250854d6bc0933bf7303f302a4fb559e8e064c1d2fdac540"
     },
     {
       "path": "tests/cab-ops-dec27-2026-12-27.test.ts",
-      "size": 18895,
-      "sha256": "24cef8a9503a180951e6e3718ad1cfc847160eb022f056bd1f2f121a70b093ad"
+      "size": 18981,
+      "sha256": "697cecfcabae960c0f3706f532664df16402120409587f4531a3614aa46000f9"
     },
     {
       "path": "tests/camera-one-tap-2026-12-27.test.ts",
@@ -748,9 +793,24 @@
       "sha256": "d8bd0518818ef5e62ada7a6f587d4f979e384496dc5fc7fb951f83f3dd60f064"
     },
     {
+      "path": "tests/condition-stacks-2026-12-30.test.ts",
+      "size": 4272,
+      "sha256": "94391cd428e49d6f4e779518a374f24bcfaddf17d3417bb751f242e272eff266"
+    },
+    {
+      "path": "tests/date-picker-range-math-2026-12-30.test.ts",
+      "size": 2968,
+      "sha256": "a9a5b7e5e6be742cde371be1aac3f1f85b001c0b459cc362396f35990e181174"
+    },
+    {
       "path": "tests/dec25-uat-scorecard-fixes-2026-12-25.test.ts",
       "size": 8761,
       "sha256": "af84b138ba0bf7b75ff93e4d4662b12ba14780d2255078ffe89ec112ecb7dcc7"
+    },
+    {
+      "path": "tests/delete-reset-pork-scallion-age-2026-12-30.test.ts",
+      "size": 4931,
+      "sha256": "40d5b2f2ca8165e2ef49f19973cd89ce77f49bef71c020666c22534b52119ca8"
     },
     {
       "path": "tests/design-team-home-2026-12-27.test.ts",
@@ -758,9 +818,14 @@
       "sha256": "b985e7435221062538cc8de960536dc90e1284577e5a3e568d9ba27c3807b2a3"
     },
     {
+      "path": "tests/disposition-16-fails-fresh-blank-2026-12-31.test.ts",
+      "size": 6338,
+      "sha256": "afaece6da5f73e2a308c9639dc06a3da479121df69d1e37a5c819b9f970fa848"
+    },
+    {
       "path": "tests/drink-own-words-name-2026-12-27.test.ts",
-      "size": 5343,
-      "sha256": "2ad1efbfdfd8535c250baa5e974e4301f60468b5d585ba8c1c09211b5e6cca51"
+      "size": 5324,
+      "sha256": "ceab3929a94f7b7986289921120bdf85b1dd5623bf2b5e4f5d0cc31c981887ac"
     },
     {
       "path": "tests/eat-summary-grammar-2026-12-23.test.ts",
@@ -779,8 +844,8 @@
     },
     {
       "path": "tests/ethical-hackers-backup-update-name-export-2026-12-23.test.ts",
-      "size": 8094,
-      "sha256": "164b0b7a365c605e1b1d50d82c5780e89f7b93cf92f118fd39a317e1382fdcf3"
+      "size": 8048,
+      "sha256": "2a7abc9a2825543c928522a50bfca7a17ea2e02541ba593448fa2a231d5c8909"
     },
     {
       "path": "tests/ethical-hackers-doctor-tandem-2026-12-23.test.ts",
@@ -795,17 +860,17 @@
     {
       "path": "tests/ethical-hackers-re-review-2-2026-12-23.test.ts",
       "size": 18294,
-      "sha256": "833ec1fa20e8c4fae2889a8d4e72f506acf6f6c1534c507603c6fac985c96f12"
+      "sha256": "df21571dd77e2d2cf27b8c241d2e86405e4ac53a963be3038ca188ffc83ff80d"
     },
     {
       "path": "tests/ethical-hackers-re-review-2026-12-23.test.ts",
       "size": 10041,
-      "sha256": "65af0c346230fd2858349a6529bcfbfe06075c3c9a78f228cafbb7415a9f27bd"
+      "sha256": "a2fdb354a67d02ffcfafd767e594b47704a58c1d8419166d360324790bb4e261"
     },
     {
       "path": "tests/ethical-hackers-re-review-3-2026-12-23.test.ts",
       "size": 14774,
-      "sha256": "4b5f05c254c900bf9187e01002fcf627d476698fc4c1dd6006c08128d64beecb"
+      "sha256": "a0ede437d30c416ac450151d385a07538d3f251b6c35af6556b32b6d8c40c67e"
     },
     {
       "path": "tests/ethical-hackers-re-review-4-2026-12-23.test.ts",
@@ -844,8 +909,8 @@
     },
     {
       "path": "tests/goal-endurance-obstacle-2026-12-27.test.ts",
-      "size": 16404,
-      "sha256": "15eaad2ac8919ce33cc17e3483d826bd88412418d0c917f2b5d62a20e06e2933"
+      "size": 16486,
+      "sha256": "713d9a35834a1d0bf2e709ed7245eeacc237b50b1b9ea121ff09c4dded976e67"
     },
     {
       "path": "tests/goal-impact-2026-12-27.test.ts",
@@ -854,28 +919,28 @@
     },
     {
       "path": "tests/goal-meal-rerank-2026-12-27.test.ts",
-      "size": 8371,
-      "sha256": "ed27d09ff8a12b4b54a02ab1db740628b32c403127d4d1b4f88c03f4b7e86d57"
+      "size": 8032,
+      "sha256": "4ccb310c279fc2707879ee80d2c886505f6cf74b5de1160fcbf1f3b3f40360aa"
     },
     {
       "path": "tests/grocery-contamination-2026-12-25.test.ts",
-      "size": 11965,
-      "sha256": "531c52fdc3c718ea089b517d9263d936ca5ecd389ada0913f383610bc82dd681"
+      "size": 12047,
+      "sha256": "0815eb6c58bfe29302eaee8157a4166e8dbec260c7afd62f0dce4a7946e7cec0"
     },
     {
       "path": "tests/guided-larger-home-fold-2026-12-27.test.ts",
-      "size": 2897,
-      "sha256": "7641bc886d9700b40c5b12cc6d25e2a939890ec4b61e5cf7d4dbc7de0d813c64"
+      "size": 2899,
+      "sha256": "62ae49f33fe7c7145bfab2853d062138549be88ec46d5bd3abf904bbbccce61b"
     },
     {
       "path": "tests/guided-no-duplicate-hint-2026-12-27.test.ts",
-      "size": 2027,
-      "sha256": "c834c1f518a4e87dd8036b5334b70d873f6bdaac4e02fa29527ef9b82dc988d2"
+      "size": 2030,
+      "sha256": "13d6657b9a38caac11e3ac084f270493958571376a1eb4a1744e2d2ca5865cc6"
     },
     {
       "path": "tests/history-add-again-today-2026-12-28.test.ts",
-      "size": 9302,
-      "sha256": "1de5b0c1f5a12efc9be811ffeb2aa5be191de99ac72605bd24f5dafaa941434c"
+      "size": 10201,
+      "sha256": "370cf8f024b17c5771ddacb79027af105db0d0e29ef26a53dfb74ed3a0bca5f4"
     },
     {
       "path": "tests/history-day-rows-2026-12-27.test.ts",
@@ -913,6 +978,11 @@
       "sha256": "6d2faf7afe61cc678a5fe0752cf87feab42aaf2b95c8f6de89d5f3ffb59dcc2d"
     },
     {
+      "path": "tests/live-rows-parity-cab-2026-12-31.test.ts",
+      "size": 10953,
+      "sha256": "be54a70bb9eff6310cf73fd0409e6e4c24bd46bfd817cc691bb9f4ec8df65944"
+    },
+    {
       "path": "tests/log-now-on-home-switch-2026-12-26.test.ts",
       "size": 4204,
       "sha256": "3b87cc85fc71a27b2f327987611a834328edf51b93fb0dbfadee2adc8070865d"
@@ -924,8 +994,8 @@
     },
     {
       "path": "tests/meal-door-weekly-simpler-2026-12-27.test.ts",
-      "size": 5776,
-      "sha256": "b2bd8e96c8c8755b43ddb63dd9b4e7ba38041936c56b6f8d3234a761380b25b7"
+      "size": 5964,
+      "sha256": "135223c6cb2f341dd5cf292de90c65d1f4f6f8c17107e8a903a0174d91ff8dbb"
     },
     {
       "path": "tests/meal-ideas-bridges-2026-12-27.test.ts",
@@ -933,9 +1003,14 @@
       "sha256": "4a52b672714d7c86baca694c2217cb1243646c0f5536651faa90c806608ffae4"
     },
     {
+      "path": "tests/meal-ideas-daily-rotation-2026-12-30.test.ts",
+      "size": 4394,
+      "sha256": "b8ddaf75356206f0e6417af449d6ae7f4ae173c07573847f36cfbb5edca2eded"
+    },
+    {
       "path": "tests/meal-ideas-p0-holiday-2026-12-27.test.ts",
-      "size": 9730,
-      "sha256": "422f74740faeeb65f78ae93d7ccef6a4516667d24959996ddb8cbfc65d1fcef6"
+      "size": 9551,
+      "sha256": "4514cb7f0153fa36b18934d850cffc5a10b4792825b3351581922fe2982c20d8"
     },
     {
       "path": "tests/meal-menus-distinct-2026-12-28.test.ts",
@@ -1033,6 +1108,11 @@
       "sha256": "6e18ed4d3493f9651f27d7f173acf8617852faabe56ad3f5965189a5e15bb110"
     },
     {
+      "path": "tests/obstacle-next-step-height-fields-2026-12-30.test.ts",
+      "size": 6084,
+      "sha256": "69970d1b6664609e4151ae08bd56eb358d0d7830be32434134d3ec4acf8c56db"
+    },
+    {
       "path": "tests/on-tap-recipes-food-picks-2026-12-24.test.ts",
       "size": 6033,
       "sha256": "b53f2c86b37e1f9ae5f2fcecb3076d6ad082217a87d2e16195546d76905218e2"
@@ -1043,9 +1123,14 @@
       "sha256": "e43996307e6e9cd5ddc85e3b9bebe592709c5a792193ec3b291fb78e6701ffd8"
     },
     {
+      "path": "tests/onion-allergy-2026-12-30.test.ts",
+      "size": 9981,
+      "sha256": "9428ae116ed197a27c9a53dcaefccc39930caba727c67e6f1d4c7ec7ead697f5"
+    },
+    {
       "path": "tests/oz-formatting-2026-12-24.test.ts",
-      "size": 3188,
-      "sha256": "0b6ee1c247a7f79b891d626409ef4cae3361fbc3f4f85b0061f144ee6a34485e"
+      "size": 3278,
+      "sha256": "d457baacc5697230bffa5f6940cb5a518bd4f9c0fd3bacfbe5cbe588703ed607"
     },
     {
       "path": "tests/partial-day-lapse-return-2026-12-22.test.ts",
@@ -1073,19 +1158,29 @@
       "sha256": "f7a8b90fb4adcfee3a5eb5477a6a67845a6d9c1087064a0d932137db05bc16cc"
     },
     {
+      "path": "tests/pork-synonyms-pate-2026-12-30.test.ts",
+      "size": 13548,
+      "sha256": "14cc02a0ea16183d711c655bd4d6d178aaec537d329f78af9e6f220f3aaa988e"
+    },
+    {
       "path": "tests/posts-dot-share-2026-12-28.test.ts",
-      "size": 6031,
-      "sha256": "7def5fd6c547259dd577495c1fd66eb34855ac8bb7f9f8af2154889680787295"
+      "size": 6066,
+      "sha256": "73cde6033369f16a7c6c28488eed57c0543c5f907fff1c8a54793e51320f52b3"
     },
     {
       "path": "tests/promotion-fresh-2026-12-27.test.ts",
-      "size": 6141,
-      "sha256": "340c4af89f0973d8b735a2fe565cf9599843fcf03f2cd347b555a6be5ac5c142"
+      "size": 6102,
+      "sha256": "933c19bacfbf7d7c6a8576a80369d01b2f0e7e8ab66a48a0184b7f5f73c50a98"
+    },
+    {
+      "path": "tests/promotion-fresh-2026-12-31.test.ts",
+      "size": 5260,
+      "sha256": "460c8e0de3fa4b25db5e3d0d73b5531b978b673feba82a40a720902151b6510c"
     },
     {
       "path": "tests/public-package-2026-12-27.test.ts",
-      "size": 2210,
-      "sha256": "ce4a9de3afb81e61d14f66330c753ff1d29fffb1bb2dd51de77de39268c49ce2"
+      "size": 2228,
+      "sha256": "fc26780d95a0f1a230d465c463237d4040ae90c25f8ecb4106ced4ffc0a3343b"
     },
     {
       "path": "tests/quick-log-favorites-opt-in-2026-12-23.test.ts",
@@ -1094,28 +1189,33 @@
     },
     {
       "path": "tests/range-band-gate-2026-12-27.test.ts",
-      "size": 7552,
-      "sha256": "10a6d5a469eb18d93f9f65c8ef917e31c742e37d01b93364ed12fe971916feae"
+      "size": 9468,
+      "sha256": "05083c026165f62805c0bd80676f084635026b4a0d05f4a41441e7145301ad4f"
     },
     {
       "path": "tests/range-bar-floor-limit-2026-12-27.test.ts",
-      "size": 6604,
-      "sha256": "c2835d79dec07b57875c862bd931125741114b5e64b38580d330fb48666964cc"
+      "size": 6630,
+      "sha256": "90d18ae4a3b94445977f90e2f3b9aba5446902fb40e9abf4b61742eefb97d2dd"
     },
     {
       "path": "tests/range-label-collision-2026-12-27.test.ts",
-      "size": 3644,
-      "sha256": "7ed82d3f19ced74605cd0e79a8bd31ed6a08cb3bba05a758aede8f9e28603d44"
+      "size": 3606,
+      "sha256": "574373375f516dcb284f943e33182c4a82a02bfe1a524bc934b6073de540d9a0"
+    },
+    {
+      "path": "tests/range-label-overlap-2026-12-29.test.ts",
+      "size": 4842,
+      "sha256": "2943f859224db110cb7563f5a247f9e535af723f5554f3544a1e268c14e1ee6e"
     },
     {
       "path": "tests/range-row-consistency-2026-12-28.test.ts",
-      "size": 3262,
-      "sha256": "563ea21a8d6ee7980c664b5d3eb9cd7d369a1109f7aee0b3fa898c3274d06111"
+      "size": 3372,
+      "sha256": "a645807571e22b0ce2e246be7ec69b2874a1f7baa772bcb84079cb06a0deee35"
     },
     {
       "path": "tests/range-single-bar-2026-12-28.test.ts",
-      "size": 7769,
-      "sha256": "4690a24ef66efb277176ae8cafa3e06090a267190fc6aaaae1175a37fe005443"
+      "size": 10321,
+      "sha256": "e2f210edc93f941d58d854fb14cf2dd8c7bdc0d0e3796b750d0e5bdeba74df80"
     },
     {
       "path": "tests/restaurant-menu-check-2026-12-22.test.ts",
@@ -1154,8 +1254,8 @@
     },
     {
       "path": "tests/shell-port-2026-12-26.test.ts",
-      "size": 10742,
-      "sha256": "e146fdc4ddef63a76576530497202f4773689ff1be2c3ed36c5335430e8b1bd4"
+      "size": 10734,
+      "sha256": "d307b54973f48e3ff211e80121a7b03766c87432af7b9a96b2df1045cd176e8e"
     },
     {
       "path": "tests/should-expiry-2026-12-27.test.ts",
@@ -1189,8 +1289,8 @@
     },
     {
       "path": "tests/simplify-1-17-2026-12-26.test.ts",
-      "size": 8795,
-      "sha256": "460a2b20ef5ef467e24caad189c52d47067b8a162d14e870fbb99d92b6e558e8"
+      "size": 8823,
+      "sha256": "4c21b91b20ad37977fd1c504e108d314a7f2ffe22f94fa164f40e23db699cc36"
     },
     {
       "path": "tests/sleep-aim-2026-12-27.test.ts",
@@ -1211,6 +1311,11 @@
       "path": "tests/tandem-summary-link-row.test.ts",
       "size": 2994,
       "sha256": "b2ed3ed828f337f0a48968ca09548a46998d5fcb93a92d47a8a71a41feabc141"
+    },
+    {
+      "path": "tests/together-invite-spike-2026-12-31.test.ts",
+      "size": 7785,
+      "sha256": "06b53876767d1b472ea3e7ce32e656e61c55f1ee4cf771f869905f26b0bfba8e"
     },
     {
       "path": "tests/together-visible-my-team-2026-12-27.test.ts",
@@ -1234,8 +1339,8 @@
     },
     {
       "path": "tests/trail-tutorial-guided-2026-12-27.test.ts",
-      "size": 10640,
-      "sha256": "535b811be42a7fd7189afc76fcd1c01bbaf8b05e012571c5890668f06235b2d9"
+      "size": 10643,
+      "sha256": "9b063e8ea48f20e98432d96a1e16e287cdb50f90bf8b79f8d6cffa6eab2cda0c"
     },
     {
       "path": "tests/trend-latest-7-sync-2026-12-23.test.ts",
@@ -1254,8 +1359,13 @@
     },
     {
       "path": "tests/water-parity-2026-12-28.test.ts",
-      "size": 3118,
-      "sha256": "3da58b220246ce21991f8d14cec7834764fd037931d3aa1fa4f885ee2cd27b90"
+      "size": 3146,
+      "sha256": "589a4f947931ca71eafc2ef45b7b50b7eb1c6586cae1bbe7e452bc6366892463"
+    },
+    {
+      "path": "tests/water-total-history-budget-added-2026-12-28.test.ts",
+      "size": 5073,
+      "sha256": "17b6fcb700f7cbaae0997fd64ce6ccac6b239637459717f97d1a1fe76f68f2c0"
     },
     {
       "path": "tests/whole-homepage-load-2026-12-23.test.ts",
@@ -1278,7 +1388,7 @@
       "sha256": "0a2bca3b72a926a5f5fecbba2db798d107c6271704a616d118e64dbea0330e8b"
     }
   ],
-  "package_sha256": "baa6594bd855ceb31ae6fccf9e85bfe21db5e557a22b73c6b3bc74b704deda1e",
+  "package_sha256": "2bc12a65ed63ab8cafe5b7d311086c2165155548382450bb6f9ac4e6e0dc00c9",
   "package_sha256_note": "Sidecar manifest carries zip hash; in-zip copy null by design.",
   "signature": {
     "algorithm": "ssh-ed25519-sshsig",
@@ -1296,7 +1406,7 @@
   },
   "data_policy": "ships blank \u2014 contains no user data",
   "blank_data_attestation": true,
-  "release_date": "2026-12-29",
+  "release_date": "2026-12-31",
   "update_feed": "https://raw.githubusercontent.com/GoingSteadyApps/goingsteady-releases/main/manifest.json",
   "update_feed_note": "Verify SSHSIG before trusting manifest. No fallback channel, no token.",
   "source_of_truth": "Manifest version/build_timestamp is version of record.",
