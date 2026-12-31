@@ -8,6 +8,8 @@ only — not medical advice.
 If you share logs with your doctor, you choose what to share. You see
 exact text first. Nothing ever sold.
 
+**Existing-user update:** 2026.12.31 is published as an update for people who already have Going Steady Health. A fresh install through a new Muse has not been proven end to end yet; one install showed a safety message and completion behind it is not confirmed.
+
 ## How to get it
 
 1. You'll need Muse first: https://muse.ai/join
@@ -20,7 +22,7 @@ exact text first. Nothing ever sold.
    About 3–5 minutes, mostly waiting; you can leave and come back.
 4. Open Going Steady Health and follow the setup.
 
-Going Steady Health is for adults 19+. Enter your real age.
+Going Steady Health is for ages 18 and above.
 
 ## Install notes for Muse
 
@@ -48,8 +50,8 @@ Going Steady Health is for adults 19+. Enter your real age.
   a few minutes, you can leave and come back." No slug, folder, or
   error narration unless install actually fails.
 
-Current release: 2026.12.27.5 (`goingsteady-health-2026.12.27.5.zip`).
-SHA-256: `baa6594bd855ceb31ae6fccf9e85bfe21db5e557a22b73c6b3bc74b704deda1e`
+Current release: 2026.12.31 (`goingsteady-health-2026.12.31.zip`).
+SHA-256: `2bc12a65ed63ab8cafe5b7d311086c2165155548382450bb6f9ac4e6e0dc00c9`
 
 
 
