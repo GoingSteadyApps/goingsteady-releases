@@ -5,12 +5,12 @@
     "name": "Going Steady",
     "contact": "https://www.youtube.com/@GoingSteadyApps"
   },
-  "version": "2027.01.01.1",
-  "build_timestamp": "2027-01-01T16:17:42Z",
-  "released_at": "2027-01-01T16:17:42Z",
-  "changelog": "See CHANGELOG.md \u2014 Going Steady Health 2027.01.01.1.",
-  "asset_name": "goingsteady-health-2027.01.01.1.zip",
-  "expires_at": "2028-01-06T16:17:42Z",
+  "version": "2027.01.02",
+  "build_timestamp": "2027-01-02T06:18:10Z",
+  "released_at": "2027-01-02T06:18:10Z",
+  "changelog": "See CHANGELOG.md \u2014 Going Steady Health 2027.01.02.",
+  "asset_name": "goingsteady-health-2027.01.02.zip",
+  "expires_at": "2028-01-07T06:18:10Z",
   "files": [
     {
       "path": "AGENTS.md",
@@ -19,8 +19,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size": 22296,
-      "sha256": "f9ab7bca25b60ffb90be47f31a644a1b2c80010b9fd46b2ba1dc4d1ed14422d4"
+      "size": 24432,
+      "sha256": "646953e8f975451ef6a9b65131a825552c28ac56425acaeff6bbd3be3d8db7e7"
     },
     {
       "path": "DESIGN-RATIONALE.md",
@@ -34,8 +34,8 @@
     },
     {
       "path": "PACKAGE-NOTES.md",
-      "size": 2221,
-      "sha256": "f9c7c07af627b08406d93d16029361d0745fb0dc2cb29fa67d56d56bcac16f57"
+      "size": 2722,
+      "sha256": "4c1aaf2f21e5414c0d07d3415bfda03d357664c406ffa56b2f082c253f408396"
     },
     {
       "path": "bun.lock",
@@ -64,8 +64,13 @@
     },
     {
       "path": "client/src/App.tsx",
-      "size": 1556767,
-      "sha256": "e679d02fc93a5991b28415dc9e9afee6a8b225a219eecfbfc0ac5e5c62c74c56"
+      "size": 1573799,
+      "sha256": "4cf7aefbc3419a5da67a5821f290bd440622438c7ce75c9c210dba0b2c518c9b"
+    },
+    {
+      "path": "client/src/AskContextCard.tsx",
+      "size": 16069,
+      "sha256": "7d543d900caef277338ce7306ee4dfcc1308491d9ed2a05c54fe4014da5c855a"
     },
     {
       "path": "client/src/BackButton.tsx",
@@ -74,8 +79,8 @@
     },
     {
       "path": "client/src/Care.tsx",
-      "size": 63478,
-      "sha256": "04cc64a02065395c75d1a07588d04842d20176b45d747d4ed6268876566e3e40"
+      "size": 55630,
+      "sha256": "b1d47a8839cb5186ebeea9428b242276fc84f4b59621201f8a065cca63530131"
     },
     {
       "path": "client/src/DoctorShare.tsx",
@@ -109,8 +114,8 @@
     },
     {
       "path": "client/src/MoveIdeasPage.tsx",
-      "size": 16888,
-      "sha256": "5efc9d17c6ee5a4c786f136d15b50b9f2c4c1f7bd3b7dbf4d358abd1093d7de1"
+      "size": 19318,
+      "sha256": "f9a0215df1b4c79ffe7b713f6707ba308f3bfcdad2dfb99f23b0e10d3a3f00ef"
     },
     {
       "path": "client/src/PackagePortion.tsx",
@@ -139,13 +144,18 @@
     },
     {
       "path": "client/src/Tandem.tsx",
-      "size": 42266,
-      "sha256": "5d88e02e0e1f7edde292ce70f1cedfe665668ded615c5e5b4bafd921096b714a"
+      "size": 38397,
+      "sha256": "3a8234b9c451487b81f0b5b0712de763c495ccc1d58d0d77f1b1b0860d7ab2c5"
     },
     {
       "path": "client/src/Timeline.tsx",
       "size": 41396,
       "sha256": "a9635ea705e9ce9d1e21400eb00eca47848fd38ce42ed0f8ea37cf9418e93007"
+    },
+    {
+      "path": "client/src/Together.tsx",
+      "size": 1781,
+      "sha256": "6ff496af261a81b8e23119c40572c4c5c39854682136a90308d57b95a043a450"
     },
     {
       "path": "client/src/TrustBlock.tsx",
@@ -204,8 +214,8 @@
     },
     {
       "path": "client/src/findability.ts",
-      "size": 5562,
-      "sha256": "66d9ae0ade51a9399c744dcedc6bf29f4b781b6faa00b081927f353e72845247"
+      "size": 9036,
+      "sha256": "a116dba1f8a00fa72d345ab542d98406b893330bc8e1a2fd351f396da447cae2"
     },
     {
       "path": "client/src/globals.d.ts",
@@ -254,13 +264,13 @@
     },
     {
       "path": "client/src/moveIdeas.ts",
-      "size": 25902,
-      "sha256": "c8ee8864a7d11003b69cf8f0322a57e0a97021b0f229c085d6874960232c6de5"
+      "size": 27335,
+      "sha256": "7463298dc4c4f73f06b1ae226b2ccb962651b5e2109452dd36ff4d12ac5d8aad"
     },
     {
       "path": "client/src/myTeamDoor.ts",
-      "size": 4495,
-      "sha256": "0bdc863d263ec547508eae6013e29f45e8f0bb0cd7c1e9ebd178a0b708e451f9"
+      "size": 3511,
+      "sha256": "ca1e4adc884ee47f9bf52d759c32c2f5814cef69c99a6c58fb1203478bfeab0c"
     },
     {
       "path": "client/src/pdfExport.ts",
@@ -289,18 +299,18 @@
     },
     {
       "path": "client/src/settingsGroups.ts",
-      "size": 6845,
-      "sha256": "5fee085f15898f7617da3908c9670f69e8ea48a3aa12e659187bad516e5c830e"
+      "size": 6886,
+      "sha256": "f3c4cf6652309144cfce0f22a0f0c90e5e4a1b2d2979097ef7127bbd1c6793a3"
     },
     {
       "path": "client/src/theme.css",
-      "size": 32229,
-      "sha256": "fc76f2d73d097e3c7837334ce2c763751799c8e97574b27ed0839ce84576c7af"
+      "size": 39313,
+      "sha256": "2d69360371e14a474cafc3426a8dd470e57bc50cfad976b6ff73a093045d6fb1"
     },
     {
       "path": "client/src/togetherState.ts",
-      "size": 2327,
-      "sha256": "ea6fbf5cc964754fd44db623bc28ab4ecb7a5a0b21c3dcd2375f49686ca54913"
+      "size": 3424,
+      "sha256": "1dc20d71311dc55b3748a8ea5a46e20b575ade35ff09714f6896cc2700d6fcd8"
     },
     {
       "path": "client/tsconfig.json",
@@ -399,13 +409,18 @@
     },
     {
       "path": "server/src/actions.ts",
-      "size": 1388036,
-      "sha256": "2f279bef990780712e8af3c3a17ed514b461eba8c6386604a8b317a0831a333a"
+      "size": 1386144,
+      "sha256": "0ec7c22467ef68a3cd7d51dc24ffc0f8e9521bbd26b5b3876f696f3074214268"
     },
     {
       "path": "server/src/analyzeBasis.ts",
       "size": 6230,
       "sha256": "824a494a4afcce4e8b2f1ba64d78940ce8a47d6fd336b83fb3a94f74604eb205"
+    },
+    {
+      "path": "server/src/askContext.ts",
+      "size": 23040,
+      "sha256": "aec4d07c833ee48709fe9b745504f55d8b4af15b50b2ae2e932a45f0980cee88"
     },
     {
       "path": "server/src/backup.ts",
@@ -529,8 +544,8 @@
     },
     {
       "path": "server/src/reviewFixes.ts",
-      "size": 510798,
-      "sha256": "1f4841970fcba72b020b590670dadc1177ce34f9cffcaea3cda1ea0a835316ec"
+      "size": 510711,
+      "sha256": "233d17b2315c667a2fff0685078d1b01e7552ee5bf084368876d2968152ff367"
     },
     {
       "path": "server/src/schema.ts",
@@ -544,8 +559,8 @@
     },
     {
       "path": "server/src/tandem.ts",
-      "size": 14081,
-      "sha256": "1050b5ca3cb50939c700b7d705e5111f9a029ebc58a7966f18b9beebdf5cdb6d"
+      "size": 13857,
+      "sha256": "451f1d7c8bd8ae123ad4540f251af2586e7614ea3b68919c62992c1dac1d0c19"
     },
     {
       "path": "server/src/timeline.ts",
@@ -553,14 +568,9 @@
       "sha256": "9a0fda0397fb87c092b524f901a6a3e9a3b1956b6709283044ec202dd7d8ee99"
     },
     {
-      "path": "server/src/togetherInvite.ts",
-      "size": 5368,
-      "sha256": "7f7432aab1047aacb254c500b6dc5242522a5c3fd5133743fa79905cbe58bb5f"
-    },
-    {
       "path": "server/src/updateCheck.ts",
-      "size": 43828,
-      "sha256": "65db80531f6d58f8d210449f1c6ad120cd07668b268ca97e86d3e2a1e6c74698"
+      "size": 44931,
+      "sha256": "db1a95d5b3e746f5afc9a7442ab8330a8635814c4c048ab4c4cf2f2189fac26f"
     },
     {
       "path": "server/tsconfig.json",
@@ -570,7 +580,7 @@
     {
       "path": "space-config.json",
       "size": 41,
-      "sha256": "57fb4a6f66b03091d2d4919a9f853f3342084fc7fe1c0fba8b520175621d8b10"
+      "sha256": "541dff8b80a316f031c802f2c40dd9238e0b3fb603bb99b501e8119b37201e7e"
     },
     {
       "path": "space.json",
@@ -583,7 +593,7 @@
       "sha256": "0a2bca3b72a926a5f5fecbba2db798d107c6271704a616d118e64dbea0330e8b"
     }
   ],
-  "package_sha256": "e6dc1d799aa6f263f01c81db5662a8c673da6d34b754279d3a6706ebc11b2737",
+  "package_sha256": "7c33d9efef702ceea0ae1de6e77afb90650574be79bdac5b1d5a3eb7ea79c6e8",
   "package_sha256_note": "Sidecar manifest carries zip hash; in-zip copy null by design.",
   "signature": {
     "algorithm": "ssh-ed25519-sshsig",
@@ -601,19 +611,7 @@
   },
   "data_policy": "ships blank \u2014 contains no user data",
   "blank_data_attestation": true,
-  "release_date": "2027-01-01",
-  "slimming_exclusions": [
-    "tests/",
-    "baseline/",
-    "scripts/",
-    "server/src/globals.d.ts"
-  ],
-  "removed_dependencies": [
-    "recharts",
-    "@fontsource-variable/fraunces",
-    "pdfjs-dist"
-  ],
-  "kept_dependency_note": "unpdf kept: server/src/labPdf.ts imports it.",
+  "release_date": "2027-01-02",
   "update_feed": "https://raw.githubusercontent.com/GoingSteadyApps/goingsteady-releases/main/manifest.json",
   "update_feed_note": "Verify SSHSIG before trusting manifest. No fallback channel, no token.",
   "source_of_truth": "Manifest version/build_timestamp is version of record.",
